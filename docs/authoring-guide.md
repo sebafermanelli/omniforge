@@ -30,6 +30,7 @@ skills/<skill-name>/
 | `description`: 1-1024 chars | specification |
 | `SKILL.md` under 500 lines; links are relative, resolve, and stay inside the skill | specification |
 | `description` starts with "Use when" | house rule |
+| `description` is valid YAML as written: no `: ` and no ` #` unless quoted. Claude Code reads it anyway; `npx skills add` skips the skill | house rule |
 | A "When not to use" section exists | house rule |
 | `evals/scenarios.md` exists | house rule |
 | `metadata.tier` is `measured` or `reference`; a reference skill has `references/sources.md` | house rule |

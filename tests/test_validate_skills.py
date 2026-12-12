@@ -84,6 +84,15 @@ class ValidateSkillTest(unittest.TestCase):
         text = GOOD.replace("Use when a request", "Helps when a request")
         self.assertHasError(self.errors(text=text), "Use when")
 
+    def test_plain_description_must_be_valid_yaml(self):
+        # a strict YAML parser (the one `npx skills add` uses) rejects these and skips the skill
+        for name, bad in (("with-colon", "is ambiguous: the answer changes"), ("with-hash", "is ambiguous #and the answer changes")):
+            with self.subTest(bad=bad):
+                self.assertHasError(self.errors(name=name, text=GOOD.replace("is ambiguous and the answer changes", bad)), "YAML")
+        quoted = GOOD.replace("description: Use when a request is ambiguous and the answer changes what gets built.",
+                              'description: "Use when a request is ambiguous: the answer changes what gets built."')
+        self.assertEqual(self.errors(name="quoted", text=quoted), [])
+
     def test_folded_description_is_read(self):
         text = GOOD.replace(
             "description: Use when a request is ambiguous and the answer changes what gets built.",

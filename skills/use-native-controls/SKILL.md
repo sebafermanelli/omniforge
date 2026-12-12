@@ -1,6 +1,6 @@
 ---
 name: use-native-controls
-description: Use when adding a button, action, toolbar item, menu item, toggle, tab or link to HTML or JSX - also when the request says "same as the others" or "done the same way" and the others are a div or span with an onclick. Requires a real button for actions and a real link for navigation, even when the neighbours are not: a clickable div cannot be reached or pressed from the keyboard.
+description: Use when adding a button, action, toolbar item, menu item, toggle, tab or link to HTML or JSX - also when the request says "same as the others" or "done the same way" and the others are a div or span with an onclick. Requires a real button for actions and a real link for navigation, even when the neighbours are not - a clickable div cannot be reached or pressed from the keyboard.
 metadata:
   tier: measured
 ---

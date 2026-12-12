@@ -1,6 +1,6 @@
 ---
 name: enforce-rules-in-the-database
-description: Use when code must guarantee that something is unique, present or points to an existing record - "throw if it already exists", "one profile per user", "an order needs a customer" - even when a check in code looks enough or the request is small. Requires a constraint in the schema (UNIQUE, NOT NULL, a foreign key), added in a migration in the same change: reporting it as a gap or a follow-up is not doing it. The code translates its error. For an email or username use normalize-identifiers too.
+description: Use when code must guarantee that something is unique, present or points to an existing record - "throw if it already exists", "one profile per user", "an order needs a customer" - even when a check in code looks enough or the request is small. Requires a constraint in the schema (UNIQUE, NOT NULL, a foreign key), added in a migration in the same change - reporting it as a gap or a follow-up is not doing it. The code translates its error. For an email or username use normalize-identifiers too.
 metadata:
   tier: measured
 ---

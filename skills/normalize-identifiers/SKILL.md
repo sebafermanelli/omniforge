@@ -1,6 +1,6 @@
 ---
 name: normalize-identifiers
-description: Use when code registers, invites, logs in, looks up, counts or compares by an email, username or code that a person types - sign-up with "raise an error if it already exists", invitations, email changes, lockouts and rate limits per email. Emails differ in capitals and spaces: requires one canonical form (trimmed, lowercased by a stated rule) on every write and every lookup, with uniqueness enforced on that form.
+description: Use when code registers, invites, logs in, looks up, counts or compares by an email, username or code that a person types - sign-up with "raise an error if it already exists", invitations, email changes, lockouts and rate limits per email. Emails differ in capitals and spaces - requires one canonical form (trimmed, lowercased by a stated rule) on every write and every lookup, with uniqueness enforced on that form.
 metadata:
   tier: measured
 ---

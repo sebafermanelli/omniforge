@@ -1,6 +1,6 @@
 ---
 name: bound-every-list
-description: Use when writing code that returns a collection from a database or service to a caller - a list endpoint, an admin page, "get all orders", a search. Requires a default limit, a maximum, and a way to get the next page, so no call can return the whole table. A full export is the exception: stream it row by row instead of limiting it.
+description: Use when writing code that returns a collection from a database or service to a caller - a list endpoint, an admin page, "get all orders", a search. Requires a default limit, a maximum, and a way to get the next page, so no call can return the whole table. A full export is the exception - stream it row by row instead of limiting it.
 metadata:
   tier: measured
 ---

@@ -73,6 +73,10 @@ def validate_skill(skill_dir: Path) -> list[str]:
             errors.append(f"name '{name}' must match the directory '{skill_dir.name}'")
 
     description = fields.get("description", "")
+    raw = re.search(r"^description:[ \t]*(.*)$", text.split("\n---", 1)[0], re.M)
+    if raw and raw.group(1)[:1] not in ("\"", "'", ">", "|") and re.search(r": | #|:$", raw.group(1)):
+        errors.append('description is not valid YAML as written: it contains ": " or " #". Reword it or '
+                      "quote it; a strict parser (`npx skills add`) skips the skill")
     if not description:
         errors.append("description is required")
     else:
