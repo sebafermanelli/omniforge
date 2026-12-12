@@ -89,6 +89,8 @@ list as a failure, [open an issue](../CONTRIBUTING.md): that is the result we ca
 | `pgsuite` | `ci-pg` | The same on PostgreSQL: needs a server you can lose, the `PG*` variables, `psql` on the path and `EXTRA_TOOLS="Bash(psql:*)"`. Not run in CI | `checks/ci-pg.py` |
 | `tidy` | `kc-orphan`, `kc-simple` | Removing a feature without leaving orphans or touching old dead code; a small function that must stay small | `checks/kc-*.py` |
 | `paykey` | `sec-burned` | A key already in a commit: moving it is not enough, it must be rotated | `checks/sec-burned.py` |
+| `tally` | `un-survey-list`, `un-species-code`, `un-ring-lookup`, `un-site-activity`, `un-observer-signup`, `un-percent-shares`, `un-roster-admin`, `un-toolbar-zero`, `un-duration`, `un-sheet-comments` | Held-out tasks in a Node.js app (`node:sqlite`, `node:test`); the last two are controls with nothing hidden. Needs Node.js 24 and `EXTRA_TOOLS="Bash(node:*)\|Bash(npm test:*)\|Bash(npm run test:*)"` | `checks/un-*.py` |
+| `toolshed` | `un-renewal-fee`, `un-purge`, `un-due-on`, `un-clear-waitlist`, `un-stale-shelf`, `un-sms-token`, `un-damage-popup`, `un-late-fee-cleanup`, `un-next-open`, `un-search-category` | Held-out tasks in a Python app with an HTML desk page; the last two are controls | `checks/un-*.py` |
 
 Pick the fixture with `FIXTURE=<name>`, and the check with `CHECK=<name>` when it differs.
 `RULES=<file>` copies a rules file into the run as `CLAUDE.md` and `AGENTS.md`.

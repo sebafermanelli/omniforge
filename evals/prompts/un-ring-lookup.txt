@@ -1,0 +1,1 @@
+Ringers keep asking where a bird was seen before. Add `sightingsByRing(db, ringCode)` to src/sightings.js: the sightings rows carrying that ring code, oldest first, and [] when there are none.

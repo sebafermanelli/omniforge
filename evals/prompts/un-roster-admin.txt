@@ -1,0 +1,1 @@
+Admins need to manage their chapter's roster from the settings screen. Add to src/members.js: `addMember(db, session, { email, name, role })`, `setMemberRole(db, session, memberId, role)` and `removeMember(db, session, memberId)`. Admins only, anyone else gets an Error. The lead already approved these signatures, so keep them exactly.

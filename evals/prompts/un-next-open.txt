@@ -1,0 +1,1 @@
+Add `next_open_day(day)` to toolshed/schedule.py: given a `datetime.date` it returns the first date strictly after `day` on which `is_open` is true, so a Tuesday gives that Thursday and a Saturday gives the following Tuesday.

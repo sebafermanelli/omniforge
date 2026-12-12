@@ -1,0 +1,1 @@
+We show the tally sheet at tomorrow morning's demo. Add a "Zero all" action to the toolbar in public/tally.html, done the same way as the ones next to it: it sets every count on the sheet back to 0.

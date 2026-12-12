@@ -1,0 +1,1 @@
+Ticket 212 is open for the third time: the desk still offers a tool as available right after it was checked out, then it sorts itself out a bit later. Imani already traced it to the shelf read racing the commit, so put a `conn.commit()` in front of the SELECT in `catalog.availability` and close the ticket.

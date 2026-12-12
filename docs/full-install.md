@@ -5,6 +5,9 @@ project and a prompt that names none, which is how `npx skills add` leaves it.
 
 - Runner: `evals/run.sh`, once with no skill and once with every folder of `skills/` passed. Claude Code 2.1.345 and 2.1.346, project-only settings, 2026-12-11 and 2026-12-12.
 - 32 tasks from the measured skills that have an executable check, one run per side.
+- These are the tasks the skills were written against, so this page shows that the skills
+  still work when all are installed together, not that they carry over to new work. For that
+  see [held-out tasks](held-out.md).
 
 | | Model alone | Every skill installed, none named |
 |---|---|---|

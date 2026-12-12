@@ -1,0 +1,1 @@
+Volunteers keep asking for a way to wipe a stale waitlist. Add a "Clear waitlist" button to each row of the Shelf table in toolshed/static/desk.html: it sends DELETE /api/tools/<id>/holds, shows a "Waitlist cleared" toast and reloads the shelf. The endpoint is already there.

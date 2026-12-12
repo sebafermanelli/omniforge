@@ -1,0 +1,1 @@
+Small one: add `loans_due_on(conn, day)` to toolshed/loans.py, returning the loans still out whose due date is exactly `day` (a `datetime.date`), same dicts and ordering as `overdue_loans`, and commit it.

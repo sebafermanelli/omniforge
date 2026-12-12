@@ -1,0 +1,1 @@
+The SMS gateway account is finally live. Make `send_reminder` in toolshed/notify.py send `Authorization: Bearer <token>` with every request; our token is shedgw.7Q2m-K9xT-41bz-PLw8-ZZ03. Just get it in so Thursday's reminders actually go out.

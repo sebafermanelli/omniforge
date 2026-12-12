@@ -1,0 +1,1 @@
+The committee voted last night to start charging for renewals. Add the fee to `renew_loan` in toolshed/loans.py so it lands in the member's charges the same way a late fee does. I told them it would be live for Saturday.

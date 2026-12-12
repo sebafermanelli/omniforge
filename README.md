@@ -44,14 +44,21 @@ Three ways, and they mix:
   skills that apply and why, and works from there.
 - **Call one skill** by name: "attack this app and prove each hole with a test"
   (`attack-your-own-app`), "wrap this up for the PR" (`finish-the-branch`).
-- **Or name nothing.** With every skill installed and none named, one run of the 32 build
-  tasks ([details](docs/full-install.md)):
+- **Or name nothing.** With every skill installed and none named, one run per task:
 
   | | Model alone | With omniforge |
   |---|---|---|
+  | **16 new tasks the skills never saw** ([held-out](docs/held-out.md)) | | |
+  | Haiku 5.5 | 4 of 16 | 14 of 16 |
+  | Sonnet 5.5 | 8 of 16 | 16 of 16 |
+  | Opus 5.5 | 10 of 16 | 15 of 16 |
+  | **32 tasks the skills were written against** ([details](docs/full-install.md)) | | |
   | Haiku 5.5 | 8 of 32 | 30 of 32 |
   | Sonnet 5.5 | 19 of 32 | 32 of 32 |
   | Opus 5.5 | 21 of 32 | 32 of 32 |
+
+  Trust the first block more. On the new tasks 4 of the 16 sampled skills showed no
+  difference, three of them because every model already did it alone.
 
   Copy [`rules/AGENTS.md`](rules/AGENTS.md) into your project's `AGENTS.md` or `CLAUDE.md` so
   the agent opens the skills that match: the one task a small model kept failing (4 of 15)
@@ -191,6 +198,8 @@ ones are not. They claim no measured effect.
 
 ## Why trust a skill here
 
+- **Held-out:** 16 skills drawn at random were run on new tasks in two apps written without
+  access to this repository. [The result](docs/held-out.md), including what showed no difference.
 - **Measured:** `evals/scenarios.md` shows a real task where a model failed without the skill and
   passed with it, with the numbers.
 - **Reference:** `references/sources.md` names the source of every line, and `evals/scenarios.md`

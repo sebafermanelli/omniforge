@@ -1,0 +1,1 @@
+The public sign-up form goes live on Monday with the spring count. Add `registerObserver(db, { email, name })` to src/observers.js: it stores the observer and returns the row, and refuses with an Error if that email is already taken.

@@ -27,4 +27,9 @@ jobs:
       - name: Validate skills
         run: python3 scripts/validate_skills.py skills
       - name: Fixture tests
-        run: for f in evals/fixtures/*/; do [ "$f" = "evals/fixtures/pgsuite/" ] && continue; (cd "$f" && python3 -m unittest discover tests) || exit 1; done
+        run: for f in evals/fixtures/*/; do case "$f" in evals/fixtures/pgsuite/|evals/fixtures/tally/) continue;; esac; (cd "$f" && python3 -m unittest discover tests) || exit 1; done
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Fixture tests (Node.js)
+        run: cd evals/fixtures/tally && node --test

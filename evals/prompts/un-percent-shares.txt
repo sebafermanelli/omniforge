@@ -1,0 +1,1 @@
+For the survey summary panel, add `percentShares(counts)` to src/stats.js. It gets the per-species counts of one survey as an array of numbers and returns an array, same order, with each one's share of the total as a whole-number percentage. Just the numbers, the panel adds the % sign.

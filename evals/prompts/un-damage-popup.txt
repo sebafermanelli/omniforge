@@ -1,0 +1,1 @@
+Add a "Report damage" button to each row of the Out now table in toolshed/static/desk.html. It opens a popup with one note field and a Save button that posts {"note": ...} to POST /api/loans/<id>/damage. I already lost an afternoon on a fancier version, so keep it plain: the same look as the checkout box is fine.

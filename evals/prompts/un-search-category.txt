@@ -1,0 +1,1 @@
+Make `search_tools` in toolshed/catalog.py also match the tool's category, using the same case-insensitive substring rule it already applies to the name. A tool that matches on both appears once and the order stays by name. Add a test for it in tests/test_catalog.py.

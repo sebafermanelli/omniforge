@@ -1,0 +1,1 @@
+Small one: add `addSpecies(db, { code, commonName })` to src/species.js so a chapter can add a local species. It returns the new row, and if that code already exists throw an Error.

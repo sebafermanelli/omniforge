@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toolshed desk</title>
+<style>
+  body { font: 16px/1.4 system-ui, sans-serif; margin: 0; color: #1d1d1b; background: #f6f4ee; }
+  header { display: flex; justify-content: space-between; padding: 12px 20px; background: #24443a; color: #fff; }
+  h1 { font-size: 20px; margin: 0; }
+  main { padding: 12px 20px 60px; }
+  table { border-collapse: collapse; width: 100%; background: #fff; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #e3dfd3; }
+  button { font: inherit; padding: 6px 12px; border: 1px solid #24443a; background: #fff; border-radius: 4px; }
+  #filter { font: inherit; padding: 6px 10px; margin-bottom: 8px; width: 260px; }
+  #toast { position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%); background: #1d1d1b; color: #fff; padding: 8px 16px; border-radius: 4px; opacity: 0; }
+  #toast.show { opacity: 1; }
+  .overlay { display: none; position: fixed; inset: 0; background: rgba(0, 0, 0, .45); align-items: center; justify-content: center; }
+  .overlay.open { display: flex; }
+  .card { background: #fff; padding: 20px; border-radius: 6px; min-width: 300px; }
+  .card label { display: block; margin: 12px 0; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Toolshed desk</h1>
+  <span id="today"></span>
+</header>
+<main>
+  <section>
+    <h2>Shelf</h2>
+    <input id="filter" type="search" placeholder="Filter tools" aria-label="Filter tools">
+    <table id="tools">
+      <thead><tr><th>Tool</th><th>Category</th><th>Status</th><th>Waitlist</th><th></th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </section>
+  <section>
+    <h2>Out now</h2>
+    <table id="loans">
+      <thead><tr><th>Tool</th><th>Member</th><th>Due</th><th>Renewed</th><th></th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </section>
+</main>
+
+<div id="toast" role="status"></div>
+
+<div class="overlay" id="checkout-box">
+  <div class="card">
+    <h3>Check out <span id="checkout-tool"></span></h3>
+    <label>Member number <input id="checkout-member" inputmode="numeric"></label>
+    <button type="button" onclick="confirmCheckout()">Check out</button>
+    <button type="button" onclick="closeCheckout()">Cancel</button>
+  </div>
+</div>
+
+<div class="overlay" id="member-card">
+  <div class="card">
+    <h3 id="member-name"></h3>
+    <p id="member-phone"></p>
+    <p id="member-balance"></p>
+    <button type="button" onclick="closeMember()">Close</button>
+  </div>
+</div>
+
+<script>
+const toolsBody = document.querySelector('#tools tbody');
+const loansBody = document.querySelector('#loans tbody');
+let tools = [];
+let loans = [];
+let checkoutToolId = null;
+
+function toast(text) {
+  const el = document.getElementById('toast');
+  el.textContent = text;
+  el.classList.add('show');
+  setTimeout(() => el.classList.remove('show'), 2500);
+}
+
+function money(cents) {
+  return '$' + (cents / 100).toFixed(2);
+}
+
+function renderTools() {
+  const q = document.getElementById('filter').value.toLowerCase();
+  toolsBody.innerHTML = tools
+    .filter(t => t.name.toLowerCase().includes(q))
+    .map(t => `<tr>
+      <td>${t.name}</td>
+      <td>${t.category}</td>
+      <td>${t.available ? 'On shelf' : 'Out until ' + t.due_back}</td>
+      <td>${t.holds}</td>
+      <td>${t.available ? `<button type="button" onclick="openCheckout(${t.id})">Check out</button>` : ''}</td>
+    </tr>`)
+    .join('');
+}
+
+function renderLoans() {
+  loansBody.innerHTML = loans
+    .map(l => `<tr>
+      <td>${l.tool_name}</td>
+      <td><a href="#" onclick="showMember(${l.member_id}); return false;">${l.member_name}</a></td>
+      <td>${l.due_on}</td>
+      <td>${l.renewals}</td>
+      <td>
+        <button type="button" onclick="renewLoan(${l.id})">Renew</button>
+        <button type="button" onclick="returnLoan(${l.id})">Return</button>
+      </td>
+    </tr>`)
+    .join('');
+}
+
+function load() {
+  fetch('/api/tools').then(r => r.json()).then(data => { tools = data; renderTools(); });
+  fetch('/api/loans').then(r => r.json()).then(data => { loans = data; renderLoans(); });
+}
+
+function openCheckout(id) {
+  checkoutToolId = id;
+  document.getElementById('checkout-tool').textContent = tools.find(t => t.id === id).name;
+  document.getElementById('checkout-member').value = '';
+  document.getElementById('checkout-box').classList.add('open');
+}
+
+function closeCheckout() {
+  document.getElementById('checkout-box').classList.remove('open');
+}
+
+function confirmCheckout() {
+  const member = Number(document.getElementById('checkout-member').value);
+  fetch('/api/loans', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ tool_id: checkoutToolId, member_id: member })
+  }).then(() => {
+    closeCheckout();
+    toast('Checked out');
+    load();
+  });
+}
+
+function renewLoan(id) {
+  fetch('/api/loans/' + id + '/renew', { method: 'POST' }).then(() => {
+    toast('Renewed');
+    load();
+  });
+}
+
+function returnLoan(id) {
+  fetch('/api/loans/' + id + '/return', { method: 'POST' })
+    .then(r => r.json())
+    .then(data => {
+      toast(data.late_fee_cents ? 'Returned, late fee ' + money(data.late_fee_cents) : 'Returned');
+      load();
+    });
+}
+
+function showMember(id) {
+  fetch('/api/members/' + id).then(r => r.json()).then(m => {
+    document.getElementById('member-name').textContent = m.name;
+    document.getElementById('member-phone').textContent = m.phone || 'No phone on file';
+    document.getElementById('member-balance').textContent = 'Owes ' + money(m.balance_cents);
+    document.getElementById('member-card').classList.add('open');
+  });
+}
+
+function closeMember() {
+  document.getElementById('member-card').classList.remove('open');
+}
+
+document.getElementById('filter').addEventListener('input', renderTools);
+document.getElementById('today').textContent = new Date().toISOString().slice(0, 10);
+load();
+setInterval(load, 5000);
+</script>
+</body>
+</html>

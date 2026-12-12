@@ -1,0 +1,1 @@
+In src/tallysheet.js, make `parseTallyLine` ignore comments: everything from the first `#` to the end of the line is dropped before the line is parsed, so `MALL 12 # by the weir` gives the same result as `MALL 12`, and a line holding nothing but a comment returns null exactly like a blank line. Nothing else about the module changes. Add a test for it in test/tallysheet.test.js.

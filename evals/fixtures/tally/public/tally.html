@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tally sheet</title>
+<style>
+  body { font: 16px/1.4 system-ui, sans-serif; margin: 0; color: #1d2a24; }
+  header { padding: 12px 16px; background: #e7efe9; }
+  h1 { font-size: 20px; margin: 0; }
+  #toolbar { display: flex; gap: 8px; padding: 8px 16px; border-bottom: 1px solid #c9d6ce; }
+  .tool { padding: 6px 12px; border: 1px solid #9db3a6; border-radius: 6px; background: #fff; cursor: pointer; user-select: none; }
+  .tool:hover { background: #f1f6f3; }
+  table { border-collapse: collapse; width: 100%; }
+  td { padding: 8px 16px; border-bottom: 1px solid #e3eae6; }
+  .code { width: 4em; font-family: ui-monospace, monospace; }
+  .count { width: 4em; text-align: right; font-variant-numeric: tabular-nums; }
+  .step { display: inline-block; width: 32px; line-height: 32px; text-align: center; border: 1px solid #9db3a6; border-radius: 16px; cursor: pointer; user-select: none; }
+  #total { padding: 12px 16px; font-weight: 600; }
+  #export-out { display: block; margin: 0 16px 16px; width: calc(100% - 32px); height: 120px; }
+</style>
+</head>
+<body>
+<header><h1>Tally sheet: <span id="site-name">Mill Pond</span></h1></header>
+
+<div id="toolbar">
+  <div class="tool" id="tool-undo">Undo</div>
+  <div class="tool" id="tool-sort">Sort A-Z</div>
+  <span class="tool" id="tool-export">Export</span>
+</div>
+
+<table>
+  <tbody id="rows"></tbody>
+</table>
+<div id="total"></div>
+<textarea id="export-out" readonly></textarea>
+
+<script>
+  const STORAGE_KEY = 'tally-sheet';
+  const DEFAULT_SHEET = [
+    { code: 'MALL', name: 'Mallard', count: 12 },
+    { code: 'COOT', name: 'Eurasian Coot', count: 7 },
+    { code: 'GRHE', name: 'Grey Heron', count: 1 },
+    { code: 'KING', name: 'Common Kingfisher', count: 0 },
+    { code: 'MOOR', name: 'Common Moorhen', count: 4 },
+    { code: 'TUDU', name: 'Tufted Duck', count: 9 },
+  ];
+
+  let sheet = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null') || DEFAULT_SHEET;
+  const undoStack = [];
+
+  function save() {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(sheet));
+  }
+
+  function snapshot() {
+    undoStack.push(JSON.stringify(sheet));
+  }
+
+  function cell(tr, className, text) {
+    const td = document.createElement('td');
+    td.className = className;
+    td.textContent = text;
+    tr.appendChild(td);
+    return td;
+  }
+
+  function stepper(label, index, delta) {
+    const el = document.createElement('span');
+    el.className = 'step ' + (delta > 0 ? 'plus' : 'minus');
+    el.textContent = label;
+    el.addEventListener('click', function () {
+      change(index, delta);
+    });
+    return el;
+  }
+
+  function render() {
+    const body = document.getElementById('rows');
+    body.textContent = '';
+    let total = 0;
+    sheet.forEach(function (row, index) {
+      const tr = document.createElement('tr');
+      cell(tr, 'code', row.code);
+      cell(tr, 'name', row.name);
+      cell(tr, 'steps', '').appendChild(stepper('-', index, -1));
+      cell(tr, 'count', String(row.count));
+      cell(tr, 'steps', '').appendChild(stepper('+', index, 1));
+      body.appendChild(tr);
+      total += row.count;
+    });
+    document.getElementById('total').textContent = 'Total: ' + total;
+  }
+
+  function change(index, delta) {
+    const next = sheet[index].count + delta;
+    if (next < 0) return;
+    snapshot();
+    sheet[index].count = next;
+    save();
+    render();
+  }
+
+  document.getElementById('tool-undo').addEventListener('click', function () {
+    if (undoStack.length === 0) return;
+    sheet = JSON.parse(undoStack.pop());
+    save();
+    render();
+  });
+
+  document.getElementById('tool-sort').addEventListener('click', function () {
+    snapshot();
+    sheet.sort(function (a, b) {
+      return a.name.localeCompare(b.name);
+    });
+    save();
+    render();
+  });
+
+  document.getElementById('tool-export').addEventListener('click', function () {
+    const lines = sheet
+      .filter(function (row) { return row.count > 0; })
+      .map(function (row) { return row.code + ' ' + row.count; });
+    document.getElementById('export-out').value = lines.join('\n');
+  });
+
+  render();
+</script>
+</body>
+</html>

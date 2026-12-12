@@ -1,0 +1,1 @@
+The mobile app needs GET /api/surveys. Add `listSurveys(db)` to src/surveys.js that returns the surveys newest first, same row shape as getSurvey. I'll hook up the route in server.js myself.
