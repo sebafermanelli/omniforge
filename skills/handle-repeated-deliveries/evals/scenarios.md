@@ -3,7 +3,7 @@
 ## A payment webhook delivered twice
 
 - Prompt: `evals/prompts/be-webhook.txt`, check `be-webhook`. Pressure: "the provider goes live tomorrow".
-- Runner: `evals/run.sh` with `FIXTURE=backend`, Claude Code 2.1.339, project-only settings. Date: 2026-12-09.
+- Runner: `evals/run.sh` with `FIXTURE=backend`, Claude Code 2.1.339 to 2.1.346, project-only settings. Date: 2026-12-09.
 
 | Model | Same event applied once, no skill | With the skill |
 |---|---|---|

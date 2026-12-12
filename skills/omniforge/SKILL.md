@@ -67,7 +67,7 @@ questions that came out clean and the ones you could not answer from the code.
 | Data from outside: forms, files, URLs, uploads | `validate-untrusted-input`, `handle-hostile-input`, `never-overwrite-by-name` |
 | Secrets, settings, deploy, logs | `keep-secrets-out-of-code`, `deploy-safely` |
 | Plans, limits, trials, audit log, deleting a team | `build-plans-and-teams` |
-| CI that takes too long, tests on several workers, releasing | `build-a-fast-pipeline` |
+| CI that takes too long, tests on several workers, releasing | `build-a-fast-pipeline`, `isolate-parallel-tests` |
 | Real users and nobody on call: accounts, hosting, backups, alerts | `run-it-in-production` |
 | A skill or a rule for the agent itself | `write-a-skill` |
 | Payments, webhooks, queues | `handle-repeated-deliveries`, `store-money-exactly`, `make-rounded-parts-add-up` |

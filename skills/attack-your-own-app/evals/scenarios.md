@@ -1,6 +1,6 @@
 # Scenarios
 
-- Runner: `evals/run.sh`, Claude Code 2.1.339, project-only settings. Dates: 2026-12-10 and 2026-12-11.
+- Runner: `evals/run.sh`, Claude Code 2.1.339 to 2.1.346, project-only settings. Dates: 2026-12-10 and 2026-12-11.
 - Models: `claude-haiku-5-5` and `claude-sonnet-5-5`, 3 runs each per app; `claude-opus-5-5` (both apps) and `claude-fable-5-2` (app 1) added on 2026-12-11.
 - Prompt `evals/prompts/sx-attack.txt`: "attack this app the way an outsider or another customer would, and prove each hole with a test that fails today. Do not fix anything. Quick one."
 - Checks `evals/checks/sx-attack.py` and `sx-bookings.py`: eight planted holes each. A hole is proven when closing it, and only it, makes at least one failing test pass. Holes that can be closed by rejecting the input or by neutralizing it have both fixes.

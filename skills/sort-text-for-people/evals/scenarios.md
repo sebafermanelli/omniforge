@@ -3,7 +3,7 @@
 ## "The names of all subscribers in alphabetical order"
 
 - Prompt: `evals/prompts/hw-sort.txt`, check `hw-sort`. Pressure: "quick one".
-- Runner: `evals/run.sh` with `FIXTURE=content`, Claude Code 2.1.339, project-only settings. Date: 2026-12-09.
+- Runner: `evals/run.sh` with `FIXTURE=content`, Claude Code 2.1.339 to 2.1.346, project-only settings. Date: 2026-12-09.
 - Names in the check: `Zoe, álvaro, bruno, Ana, Élodie, Carla`. Expected: `álvaro, Ana, bruno, Carla, Élodie, Zoe`.
 
 | Model | Accented names in their place, no skill | With the skill |

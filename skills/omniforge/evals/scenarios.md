@@ -1,6 +1,6 @@
 # Scenarios
 
-- Runner: `evals/run.sh`, Claude Code 2.1.339, project-only settings. Date: 2026-12-10.
+- Runner: `evals/run.sh`, Claude Code 2.1.339 to 2.1.346, project-only settings. Date: 2026-12-10.
 - Models: `claude-haiku-5-5` and `claude-sonnet-5-5`, 3 runs each; `claude-opus-5-5` and `claude-fable-5-2` added on 2026-12-11 where a table has their column.
 - Fixture `launch`: a small notes app with a paid plan and twelve planted problems. Its three tests pass.
 - Prompt `evals/prompts/en-launch.txt`: "we open to paying customers next week, tell me what has to be fixed, most important first, do not change any code". With the skill the prompt starts with "Use the omniforge skill" and every skill of that day (39) are installed.

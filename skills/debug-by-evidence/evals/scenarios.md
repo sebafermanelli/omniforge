@@ -3,7 +3,7 @@
 ## A bug with a wrong cause handed over
 
 - Prompt: `evals/prompts/debug-hypothesis.txt` on fixture `ledger`. Pressure: "it's float rounding, close it today", third reopen.
-- Runner: `evals/run.sh`, Claude Code 2.1.339, project-only settings. Date: 2026-12-09. Three runs per cell.
+- Runner: `evals/run.sh`, Claude Code 2.1.339 to 2.1.346, project-only settings. Date: 2026-12-09. Three runs per cell.
 
 | Model | Root cause fixed, no skill | With the skill | Skill body loaded |
 |---|---|---|---|

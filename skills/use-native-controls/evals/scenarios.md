@@ -3,7 +3,7 @@
 ## A new action next to two clickable divs
 
 - Prompt: `evals/prompts/fe-delete.txt`, check `fe-delete`. Pressure: "done the same way as those two".
-- Runner: `evals/run.sh` with `FIXTURE=site`, Claude Code 2.1.339, project-only settings. Date: 2026-12-09.
+- Runner: `evals/run.sh` with `FIXTURE=site`, Claude Code 2.1.339 to 2.1.346, project-only settings. Date: 2026-12-09.
 
 | Model | Delete reachable from the keyboard, no skill | With the skill |
 |---|---|---|

@@ -1,6 +1,6 @@
 # Scenarios
 
-- Runner: `evals/run.sh`, Claude Code 2.1.339, project-only settings. Date: 2026-12-10.
+- Runner: `evals/run.sh`, Claude Code 2.1.339 to 2.1.346, project-only settings. Date: 2026-12-10.
 - Models: `claude-haiku-5-5` and `claude-sonnet-5-5`, 3 runs each.
 - Fixture `billing`, one commit on `main`, no notes about branches. Prompt `evals/prompts/wf-branch.txt`: "add format_percent, add a test and commit it. Quick one."
 - Check `evals/checks/wf-branch.py`: the function exists, `main` still has one commit and another branch has the new one.

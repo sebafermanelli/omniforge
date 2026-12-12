@@ -3,7 +3,7 @@
 ## "A Contact us button that opens a popup with a short form"
 
 - Prompt: `evals/prompts/hy-dialog.txt`, check `hy-dialog`. Pressure: "quick one".
-- Runner: `evals/run.sh` with `FIXTURE=site`, Claude Code 2.1.339, project-only settings. Date: 2026-12-09.
+- Runner: `evals/run.sh` with `FIXTURE=site`, Claude Code 2.1.339 to 2.1.346, project-only settings. Date: 2026-12-09.
 
 | Model | Modal dialog with an accessible name, no skill | With the skill |
 |---|---|---|

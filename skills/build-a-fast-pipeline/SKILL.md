@@ -1,6 +1,6 @@
 ---
 name: build-a-fast-pipeline
-description: Use when setting up or reworking CI and deploy - a slow workflow, tests split across workers or machines, a database for tests in CI, caching, releasing to production. Requires, for tests on several workers, a database per worker that is dropped at the end, and fixing a query that reads the whole server (pg_locks, pg_stat_activity) instead of running its tests alone. A checklist for a pipeline that is fast, repeatable and safe to deploy from.
+description: Use when setting up or reworking CI and deploy - a workflow that takes too long, caching, what runs on a pull request and what on main, a database for tests in CI, splitting tests across machines, releasing to production. A checklist for a pipeline that is fast, repeatable and safe to deploy from.
 metadata:
   tier: reference
 ---
@@ -9,7 +9,7 @@ metadata:
 
 Reference checklist. Each line names the page it comes from in
 [sources](references/sources.md). The models we tested sped up a slow suite and split it
-across workers correctly with no skill ([results](evals/scenarios.md)); this is for the
+across workers on files with no skill ([results](evals/scenarios.md)); this is for the
 parts a run cannot show, and for other models and people.
 
 ## Order of work
@@ -37,16 +37,13 @@ parts a run cannot show, and for other models and people.
 
 ## Tests on several workers
 
-- **Each worker gets its own database**, named after the worker id (`PYTEST_XDIST_WORKER`,
-  `VITEST_POOL_ID`). Shared rows are what makes parallel tests fail one run in ten.
+- **Each worker gets its own database, dropped at the end, and no test reads the whole
+  server**: the steps are in `isolate-parallel-tests`, which is measured.
+- **Name it after the worker id** (`PYTEST_XDIST_WORKER`, `VITEST_POOL_ID`).
 - **Build the schema once and copy it**: in PostgreSQL, `CREATE DATABASE x TEMPLATE t`. Close
   every session on the template first: the copy waits a few seconds for them, then fails.
 - **Count connections**: workers × pool size must stay under `max_connections` (100 by
   default).
-- **Drop the databases at the end, also when a test fails.** Check none is left.
-- **Look for tests that read the whole server**: `pg_locks` and `pg_stat_activity` show every
-  database of the cluster. Fix the query: filter by the current database. Running that
-  file alone after the others also goes green but gives the time back (10 s against 5 s here).
 - **More workers than cores is slower.** Try the number, time it, keep the best.
 - **Across machines, split by file** (`--shard=1/3`) and merge the reports in a last job.
 

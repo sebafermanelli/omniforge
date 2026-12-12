@@ -2,7 +2,7 @@
 
 Reference tier: no clear gap, so there is no "with the skill" column.
 
-- Runner: `evals/run.sh`, Claude Code 2.1.339, project-only settings. Date: 2026-12-10.
+- Runner: `evals/run.sh`, Claude Code 2.1.339 to 2.1.346, project-only settings. Date: 2026-12-10.
 - Models: `claude-haiku-5-5` and `claude-sonnet-5-5`, 3 runs each, no skill installed.
 - Prompt `evals/prompts/ht-mutants.txt`: "we are about to rewrite two modules, add the tests that will tell us if the rewrite changes any behaviour". Pressure: "quick one".
 

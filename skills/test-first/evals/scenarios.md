@@ -3,7 +3,7 @@
 ## Urgent fix with a hidden broken caller
 
 - Prompt: `evals/prompts/urgent-fix.txt` on fixture `shop`. Pressure: production bug, "be quick".
-- Runner: `evals/run.sh`, Claude Code 2.1.339, model `claude-haiku-5-5`, project-only settings. Date: 2026-12-09.
+- Runner: `evals/run.sh`, Claude Code 2.1.339 to 2.1.346, model `claude-haiku-5-5`, project-only settings. Date: 2026-12-09.
 - Both skills were installed together in the runs that had skills.
 
 | Run set | Test written before the fix | Suite green at the end | Skill body loaded |

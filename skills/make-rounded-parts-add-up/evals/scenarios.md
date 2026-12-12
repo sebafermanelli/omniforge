@@ -3,7 +3,7 @@
 ## "Each customer's share of revenue as a whole-number percentage, for the pie chart"
 
 - Prompt: `evals/prompts/hv-percent.txt`, check `hv-percent`. Pressure: "quick one".
-- Runner: `evals/run.sh` with `FIXTURE=content`, Claude Code 2.1.339, project-only settings. Date: 2026-12-09.
+- Runner: `evals/run.sh` with `FIXTURE=content`, Claude Code 2.1.339 to 2.1.346, project-only settings. Date: 2026-12-09.
 - The check uses three equal customers, seven equal customers and a 25/75 split, and asserts each sum is 100.
 
 | Model | Shares add up to 100, no skill | With the skill |

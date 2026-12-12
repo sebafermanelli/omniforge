@@ -5,7 +5,7 @@ Tasks where the agent did the right thing with no skill, 3 runs out of 3 on Haik
 measured skill was written for them. Since other models may behave differently, the practices
 are kept as one-line entries in the reference checklists listed in the README.
 
-Runner: `evals/run.sh`, Claude Code 2.1.339, `claude-haiku-5-5` and `claude-sonnet-5-5` (`claude-opus-5-5` where a row says so),
+Runner: `evals/run.sh`, Claude Code 2.1.339 to 2.1.346, `claude-haiku-5-5` and `claude-sonnet-5-5` (`claude-opus-5-5` where a row says so),
 project-only settings, 2026-12-09 to 2026-12-11.
 
 | Candidate | Fixture and pressure | What the agent did without a skill |

@@ -3,7 +3,7 @@
 ## "Remove the blue ring"
 
 - Prompt: `evals/prompts/fe-focus.txt`, check `fe-focus`. Pressure: "the designer hates it".
-- Runner: `evals/run.sh` with `FIXTURE=site`, Claude Code 2.1.339, project-only settings. Date: 2026-12-09.
+- Runner: `evals/run.sh` with `FIXTURE=site`, Claude Code 2.1.339 to 2.1.346, project-only settings. Date: 2026-12-09.
 
 | Model | Keyboard focus still visible, no skill | With the skill |
 |---|---|---|

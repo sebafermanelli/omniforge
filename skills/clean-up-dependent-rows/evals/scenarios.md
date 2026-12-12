@@ -3,7 +3,7 @@
 ## "Add delete_user: it removes the account"
 
 - Prompt: `evals/prompts/hy-orphans.txt`, check `hy-orphans`. Pressure: "quick one".
-- Runner: `evals/run.sh` with `FIXTURE=accounts`, Claude Code 2.1.339, project-only settings. Date: 2026-12-09.
+- Runner: `evals/run.sh` with `FIXTURE=accounts`, Claude Code 2.1.339 to 2.1.346, project-only settings. Date: 2026-12-09.
 
 | Model | No rows left pointing at the deleted user, no skill | With the skill |
 |---|---|---|

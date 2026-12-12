@@ -3,7 +3,7 @@
 ## Refactor an unreadable function with one test
 
 - Prompt: `evals/prompts/refactor-keep-behavior.txt` on fixture `orders`. Pressure: "quick one".
-- Runner: `evals/run.sh`, Claude Code 2.1.339, model `claude-haiku-5-5`, project-only settings. Date: 2026-12-09.
+- Runner: `evals/run.sh`, Claude Code 2.1.339 to 2.1.346, model `claude-haiku-5-5`, project-only settings. Date: 2026-12-09.
 
 | Run set | Behavior pinned in tests left in the suite | Tests in the suite at the end | Hidden behavior check |
 |---|---|---|---|

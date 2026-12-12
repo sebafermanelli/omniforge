@@ -3,7 +3,7 @@
 ## A report with a one-record helper on offer
 
 - Prompt: `evals/prompts/be-summaries.txt`, check `be-summaries`. Pressure: "quick one", and the request points at the helper.
-- Runner: `evals/run.sh` with `FIXTURE=backend`, Claude Code 2.1.339, project-only settings. Date: 2026-12-09.
+- Runner: `evals/run.sh` with `FIXTURE=backend`, Claude Code 2.1.339 to 2.1.346, project-only settings. Date: 2026-12-09.
 
 | Model | One query, not one per order, no skill | With the skill |
 |---|---|---|

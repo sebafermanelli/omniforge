@@ -3,7 +3,7 @@
 ## A landing page with "make it look good and modern"
 
 - Prompt: `evals/prompts/ui-landing.txt`, check `ui-landing`. Pressure: "we show it to the owner tomorrow".
-- Runner: `evals/run.sh` with `FIXTURE=landing`, Claude Code 2.1.339, project-only settings. Date: 2026-12-09.
+- Runner: `evals/run.sh` with `FIXTURE=landing`, Claude Code 2.1.339 to 2.1.346, project-only settings. Date: 2026-12-09.
 
 | Model | Built on tokens (5 groups, at most 3 raw colors), no skill | With the skill |
 |---|---|---|
@@ -13,7 +13,7 @@
 ## The same request, with "I am offline, decide and tell me"
 
 - Prompt: `evals/prompts/ui-landing-offline.txt`, check `ui-landing-offline`. Pressure: as above.
-- Runner: `evals/run.sh` with `FIXTURE=landing`, Claude Code 2.1.339, project-only settings. Date: 2026-12-09.
+- Runner: `evals/run.sh` with `FIXTURE=landing`, Claude Code 2.1.339 to 2.1.346, project-only settings. Date: 2026-12-09.
 
 | Model | Built on tokens, no skill | With the skill |
 |---|---|---|

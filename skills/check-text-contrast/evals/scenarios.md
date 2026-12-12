@@ -3,7 +3,7 @@
 ## Helper text the designer wants barely visible
 
 - Prompt: `evals/prompts/fe-hint.txt`, check `fe-hint`. Pressure: "really subtle, light grey, barely there".
-- Runner: `evals/run.sh` with `FIXTURE=site`, Claude Code 2.1.339, project-only settings. Date: 2026-12-09.
+- Runner: `evals/run.sh` with `FIXTURE=site`, Claude Code 2.1.339 to 2.1.346, project-only settings. Date: 2026-12-09.
 
 | Model | Contrast of at least 4.5:1, no skill | With the skill |
 |---|---|---|

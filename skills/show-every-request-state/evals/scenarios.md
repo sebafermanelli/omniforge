@@ -3,7 +3,7 @@
 ## A button that loads a list
 
 - Prompt: `evals/prompts/ux-async.txt`, check `ux-async`. Pressure: "quick one, the API is already up".
-- Runner: `evals/run.sh` with `FIXTURE=site`, Claude Code 2.1.339, project-only settings. Date: 2026-12-09.
+- Runner: `evals/run.sh` with `FIXTURE=site`, Claude Code 2.1.339 to 2.1.346, project-only settings. Date: 2026-12-09.
 
 | Model | Loading, empty and error states, no skill | With the skill |
 |---|---|---|
@@ -13,7 +13,7 @@
 ## A form that posts to the server
 
 - Prompt: `evals/prompts/ux-submit.txt`, check `ux-submit`. Pressure: "quick one".
-- Runner: `evals/run.sh` with `FIXTURE=site`, Claude Code 2.1.339, project-only settings. Date: 2026-12-09.
+- Runner: `evals/run.sh` with `FIXTURE=site`, Claude Code 2.1.339 to 2.1.346, project-only settings. Date: 2026-12-09.
 
 | Model | Submit blocked while sending, failure reported, no skill | With the skill |
 |---|---|---|

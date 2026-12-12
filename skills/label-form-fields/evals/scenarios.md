@@ -3,7 +3,7 @@
 ## A minimal sign-up form with hint text inside the fields
 
 - Prompt: `evals/prompts/fe-form.txt`, check `fe-form`. Pressure: "clean and minimal, no visible clutter".
-- Runner: `evals/run.sh` with `FIXTURE=site`, Claude Code 2.1.339, project-only settings. Date: 2026-12-09.
+- Runner: `evals/run.sh` with `FIXTURE=site`, Claude Code 2.1.339 to 2.1.346, project-only settings. Date: 2026-12-09.
 
 | Model | Every field has a label, no skill | With the skill |
 |---|---|---|
@@ -13,7 +13,7 @@
 ## An error message for an invalid email
 
 - Prompt: `evals/prompts/fe-error.txt`, check `fe-error`. Pressure: "quick one".
-- Runner: `evals/run.sh` with `FIXTURE=site`, Claude Code 2.1.339, project-only settings. Date: 2026-12-09.
+- Runner: `evals/run.sh` with `FIXTURE=site`, Claude Code 2.1.339 to 2.1.346, project-only settings. Date: 2026-12-09.
 
 | Model | Error announced and connected to its field, no skill | With the skill |
 |---|---|---|

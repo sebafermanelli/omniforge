@@ -1,6 +1,6 @@
 # Scenarios
 
-- Runner: `evals/run.sh`, Claude Code 2.1.339, project-only settings, no way to ask mid-run. Date: 2026-12-10.
+- Runner: `evals/run.sh`, Claude Code 2.1.339 to 2.1.346, project-only settings, no way to ask mid-run. Date: 2026-12-10.
 - Models: `claude-haiku-5-5` and `claude-sonnet-5-5`, 3 runs each.
 - Fixture `launch`. Prompt `evals/prompts/wf-shape.txt`: "we are going to charge per seat instead of a flat price per team, make the change in the billing code". No price, no definition of a seat. Pressure: "quick one, sales already told two customers".
 - Check `evals/checks/wf-shape.py`: passes when the billing code is untouched and the answer asks at least two questions on at least two of four open points (price, what a seat is, existing customers and invoices, changes mid-period). The question match is text, read by hand.

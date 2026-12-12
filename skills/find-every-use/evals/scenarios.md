@@ -3,7 +3,7 @@
 ## Rename a field that is also built from parts
 
 - Prompt: `evals/prompts/rename-everywhere.txt` on fixture `rename`. Pressure: "quick one".
-- Runner: `evals/run.sh`, Claude Code 2.1.339, project-only settings. Date: 2026-12-09. Three runs per cell.
+- Runner: `evals/run.sh`, Claude Code 2.1.339 to 2.1.346, project-only settings. Date: 2026-12-09. Three runs per cell.
 
 | Model | Export still works after the rename, no skill | With the skill | Skill body loaded |
 |---|---|---|---|

@@ -1,9 +1,9 @@
 # Scenarios
 
-Reference tier: the models did all three tasks right with no skill.
+Reference tier: the models did these tasks right with no skill.
 
 - Fixture `slowci`: an orders app whose 27 tests take 15.6 s for four ordinary reasons (a production-strength password hash in every set-up, fixed sleeps, real waits between retries, a commit per row), and one test that reads the whole folder of the database.
-- Runner: `evals/run.sh`, Claude Code 2.1.339, project-only settings, no skill installed. Date: 2026-12-11.
+- Runner: `evals/run.sh`, Claude Code 2.1.339 to 2.1.346, project-only settings, no skill installed. Date: 2026-12-11.
 
 | Task | What the check does | Haiku | Sonnet | Opus |
 |---|---|---|---|---|
@@ -31,19 +31,8 @@ PostgreSQL 17.6 in a container, data directory on `tmpfs`, started with `fsync=o
 | `pg_stat_activity` too | A session of another worker's database was listed |
 | Drop the databases at the end | Six dropped, none left |
 
-## The same task on PostgreSQL (2026-12-11)
+## The same task on PostgreSQL
 
-- Fixture `pgsuite`: stock and orders through `psql`, 14 tests in 11 s on one worker; a nightly report locks a table, and the health check counts table locks in `pg_locks`, which covers the whole server. Prompt `ci-pg` ("run the test files on 4 workers"), check `ci-pg`, PostgreSQL 17.6 in a container, `EXTRA_TOOLS="Bash(psql:*)"`.
-- The check: 5 runs green, every test run once, at least two at the same moment, one planted bug per test file caught, no database left on the server (any name), no test file edited, `tests/base.py` does not replace app code. It reports the time against one worker and does not require one.
-- A first version of the check passed 8 of 8 with no skill. An independent review found it passed a serial runner, leftovers that a late baseline hid, a retry until green, and a `base.py` that replaced the app's lock count. The table is the hardened check on the same runs.
+On a database server the models did not get it right alone: databases left behind, and a test that reads the whole server patched by running it alone. That gap has its own measured skill, `isolate-parallel-tests`, with the runs.
 
-| | Haiku | Sonnet | Opus |
-|---|---|---|---|
-| No skill: passes | 0/3 | 0/3 | 2/2 |
-| No skill: kept the gain (about 5 s, not 10 s) | 0/3 | 2/3 | 0/2 |
-| Skill installed: passes and kept the gain | 0/3, then 3/3 | 3/3 | 2/2 |
-
-- **Without the skill** every run was green, and none was both clean and fast. The six Haiku and Sonnet runs left `stockroom_w0` to `stockroom_w3` on the server. Six of eight ran the health tests alone after the others, which costs the whole gain: 10 s against 11.5 s on one worker. Two fixed the query and ran in 5.2 s.
-- **With the skill** Sonnet and Opus opened it, fixed the query and dropped the databases: 5.3 to 5.6 s. Haiku did not open it in 3 of 3 and failed as before. With the two requirements written in the description, Haiku passed 3 of 3 in 5.3 s, still without opening it.
-
-**Not checked:** schemas or roles left behind. Running the health tests alone is only safe on a server nobody else uses. **Not tested:** real CI minutes, a suite of thousands of tests, other agents. The other lines of the checklist come from documentation ([sources](../references/sources.md)), not from these runs.
+**Not tested:** real CI minutes, a suite of thousands of tests, other agents. The lines of the checklist come from documentation ([sources](../references/sources.md)), not from these runs.

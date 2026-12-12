@@ -44,12 +44,18 @@ Three ways, and they mix:
   skills that apply and why, and works from there.
 - **Call one skill** by name: "attack this app and prove each hole with a test"
   (`attack-your-own-app`), "wrap this up for the PR" (`finish-the-branch`).
-- **Or name nothing.** With every skill installed and none named, 90 of 96 runs of the measured
-  tasks passed on Haiku and Sonnet; Opus 5.5, one run per task, went from 21 of 32 without
-  skills to 32 of 32 ([details](docs/full-install.md)). Copy
-  [`rules/AGENTS.md`](rules/AGENTS.md) into your project's `AGENTS.md` or `CLAUDE.md` so the
-  agent opens the skills that match: the one task a small model kept failing (4 of 15) passed
-  4 of 4 with it.
+- **Or name nothing.** With every skill installed and none named, one run of the 32 build
+  tasks ([details](docs/full-install.md)):
+
+  | | Model alone | With omniforge |
+  |---|---|---|
+  | Haiku 5.5 | 8 of 32 | 30 of 32 |
+  | Sonnet 5.5 | 19 of 32 | 32 of 32 |
+  | Opus 5.5 | 21 of 32 | 32 of 32 |
+
+  Copy [`rules/AGENTS.md`](rules/AGENTS.md) into your project's `AGENTS.md` or `CLAUDE.md` so
+  the agent opens the skills that match: the one task a small model kept failing (4 of 15)
+  passed 4 of 4 with it.
 
 | You want to | Start with |
 |---|---|
@@ -62,7 +68,7 @@ Three ways, and they mix:
 
 ## Measured skills
 
-37 skills where a model failed a task without the skill and passed with it. Each number is runs of a real task in a small repository: without the skill → with it.
+38 skills where a model failed a task without the skill and passed with it. Each number is runs of a real task in a small repository: without the skill → with it.
 
 **Workflow**
 
@@ -78,6 +84,7 @@ Three ways, and they mix:
 | [`debug-by-evidence`](skills/debug-by-evidence) | Someone already "knows" the cause | Root cause fixed | no gap | 0/3 → 3/3 |
 | [`leave-a-trail`](skills/leave-a-trail) | Starting a long task, or resuming one | Interrupted task finished by a new session | 0/3 → 4/6 | 0/3 → 4/4 |
 | [`find-every-use`](skills/find-every-use) | Renaming or removing a shared name | Untested export still works | no gap | 0/3 → 3/3 |
+| [`isolate-parallel-tests`](skills/isolate-parallel-tests) | Running tests on several workers against one database server | Clean and correct on 4 workers, PostgreSQL (and twice as fast: 5 s, not 10) | 0/3 → 3/3 | 0/3 → 3/3 |
 | [`follow-project-conventions`](skills/follow-project-conventions) | The request leaves a format open | Follows the project's docs | no gap | 2/3 → 3/3 |
 
 **Security**
@@ -141,12 +148,8 @@ Three ways, and they mix:
 | Attack, all 8 holes proven by a test (`attack-your-own-app`) | 1/6 → 6/6, two apps | 0/3 → 5/6 |
 | The larger model plans, Haiku builds: 12 of 12 requirements (no skill) | 3/3 | 2/2 |
 
-Build tasks on Opus 5.5:
-
-| | Without skills | With them |
-|---|---|---|
-| The 32 build tasks of the tables above, every skill installed, none named, one run each | 21/32 | 32/32 |
-| The 11 of those that Opus failed alone, three runs each | 3/33 | 33/33 |
+The 11 build tasks that Opus failed alone, three runs each: 3/33 without skills, 33/33 with
+every skill installed ([details](docs/full-install.md)).
 
 Notes on some rows:
 
@@ -180,7 +183,7 @@ ones are not. They claim no measured effect.
 | [`hand-off-work`](skills/hand-off-work) | Writing a plan or brief someone else will carry out | 2 tasks: a plan executed by a fresh session |
 | [`finish-the-branch`](skills/finish-the-branch) | Work called finished, before the commit or PR | 1 task with a hidden failing test |
 | [`build-accounts-safely`](skills/build-accounts-safely) | Login, password reset, tokens and links | 1 task with an executable check, plus named sources |
-| [`build-a-fast-pipeline`](skills/build-a-fast-pipeline) | Slow CI, tests on several workers, the test database, deploy | GitHub, PostgreSQL, pytest-xdist, Vitest · 3 tasks; on PostgreSQL, clean and fast: Haiku 0/3 → 3/3, Sonnet 0/3 → 3/3 |
+| [`build-a-fast-pipeline`](skills/build-a-fast-pipeline) | Slow CI, tests on several workers, the test database, deploy | GitHub, PostgreSQL, pytest-xdist, Vitest · 2 tasks |
 | [`run-it-in-production`](skills/run-it-in-production) | Accounts, hosting, releases, backups and alerts for a team with nobody on call | OWASP · no task |
 | [`build-plans-and-teams`](skills/build-plans-and-teams) | Plan limits, trials, proration, audit log, API keys, deleting a team | 6 tasks with executable checks, on three models |
 | [`write-a-skill`](skills/write-a-skill) | Writing or editing a skill or a rule for an agent | The mistakes made while building this repository, each with its record |

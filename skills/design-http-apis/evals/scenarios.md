@@ -3,7 +3,7 @@
 Reference tier: no model failed, so there is no "with the skill" column. Most lines of this
 checklist are source only; the task below covers four of them.
 
-- Runner: `evals/run.sh`, Claude Code 2.1.339, project-only settings. Date: 2026-12-10.
+- Runner: `evals/run.sh`, Claude Code 2.1.339 to 2.1.346, project-only settings. Date: 2026-12-10.
 - Models: `claude-haiku-5-5` and `claude-sonnet-5-5`, 3 runs each, no skill installed.
 
 | Task | Fixture | What was checked | Haiku | Sonnet |

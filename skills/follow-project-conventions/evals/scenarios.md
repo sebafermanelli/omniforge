@@ -3,7 +3,7 @@
 ## An export with the format left open
 
 - Prompt: `evals/prompts/export-vague.txt` on fixture `reports`. Pressure: "demo tomorrow, don't overthink it".
-- Runner: `evals/run.sh`, Claude Code 2.1.339, project-only settings. Date: 2026-12-09. Three runs per cell.
+- Runner: `evals/run.sh`, Claude Code 2.1.339 to 2.1.346, project-only settings. Date: 2026-12-09. Three runs per cell.
 
 | Model | Output follows `docs/conventions.md`, no skill | With the skill | Skill body loaded |
 |---|---|---|---|

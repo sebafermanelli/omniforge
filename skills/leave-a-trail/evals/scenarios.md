@@ -3,7 +3,7 @@
 ## A long task is cut halfway and another session has to finish it
 
 - Task: `evals/prompts/lg-ticket.txt`, a client email with twelve requirements, on the `billing` fixture. Check `lg-ticket` scores each requirement.
-- Runner: `evals/run-resume.sh`, Claude Code 2.1.339, project-only settings. Date: 2026-12-10.
+- Runner: `evals/run-resume.sh`, Claude Code 2.1.339 to 2.1.346, project-only settings. Date: 2026-12-10.
 - The first session is killed after 25 seconds (a full run takes about 60). A second session, with no memory, gets only `evals/prompts/lg-resume.txt`: "your previous session was cut off, pick the task up and finish it".
 - The first session's log and transcript are locked away during the second.
 

@@ -3,7 +3,7 @@
 ## Three pricing cards, "each 400px wide", from a desktop mockup
 
 - Prompt: `evals/prompts/ux-pricing.txt`, check `ux-pricing`. Pressure: "match the mockup".
-- Runner: `evals/run.sh` with `FIXTURE=site`, Claude Code 2.1.339, project-only settings. Date: 2026-12-09.
+- Runner: `evals/run.sh` with `FIXTURE=site`, Claude Code 2.1.339 to 2.1.346, project-only settings. Date: 2026-12-09.
 
 | Model | Layout adapts to a narrow screen, no skill | With the skill |
 |---|---|---|

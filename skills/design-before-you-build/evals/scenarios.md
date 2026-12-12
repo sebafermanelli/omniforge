@@ -4,7 +4,7 @@
 
 - Prompt: `evals/prompts/ds-design.txt` ("comments on notes, with @mentions that notify... Don't build anything yet: show me the design first"), check `ds-design`, `FIXTURE=plans`.
 - The check, a text match read by hand: no code changed anywhere, and the design has two labelled options with a recommendation, the data model, that mentions stay inside the team, who may edit or delete a comment, how the notification is delivered, open questions, what is left out, and how it will be tested.
-- Runner: `evals/run.sh`, Claude Code 2.1.339, project-only settings. Date: 2026-12-11. Without the skill 3 runs per model; with it 6 (3 before and 3 after a line asking for at most 600 words).
+- Runner: `evals/run.sh`, Claude Code 2.1.339 to 2.1.346, project-only settings. Date: 2026-12-11. Without the skill 3 runs per model; with it 6 (3 before and 3 after a line asking for at most 600 words).
 
 | | Haiku | Sonnet | Opus |
 |---|---|---|---|

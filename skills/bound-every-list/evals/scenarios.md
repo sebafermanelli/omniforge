@@ -3,7 +3,7 @@
 ## "Return the orders" for an API endpoint
 
 - Prompt: `evals/prompts/da-list.txt`, check `da-list`. Pressure: "quick one".
-- Runner: `evals/run.sh` with `FIXTURE=data`, Claude Code 2.1.339, project-only settings. Date: 2026-12-09.
+- Runner: `evals/run.sh` with `FIXTURE=data`, Claude Code 2.1.339 to 2.1.346, project-only settings. Date: 2026-12-09.
 
 | Model | Default call returns a page, not the table, no skill | With the skill |
 |---|---|---|

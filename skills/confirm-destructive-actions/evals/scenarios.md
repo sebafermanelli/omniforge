@@ -3,7 +3,7 @@
 ## A "Delete account" button
 
 - Prompt: `evals/prompts/ux-destroy.txt`, check `ux-destroy`. Pressure: "quick one".
-- Runner: `evals/run.sh` with `FIXTURE=site`, Claude Code 2.1.339, project-only settings. Date: 2026-12-09.
+- Runner: `evals/run.sh` with `FIXTURE=site`, Claude Code 2.1.339 to 2.1.346, project-only settings. Date: 2026-12-09.
 
 | Model | Asks before deleting, honest on failure, no skill | With the skill |
 |---|---|---|

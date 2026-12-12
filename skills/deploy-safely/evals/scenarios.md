@@ -2,7 +2,7 @@
 
 Reference tier: no model failed, so there is no "with the skill" column.
 
-- Runner: `evals/run.sh` with `FIXTURE=service` (`private` for the build secret), Claude Code 2.1.339, project-only settings. Date: 2026-12-09.
+- Runner: `evals/run.sh` with `FIXTURE=service` (`private` for the build secret), Claude Code 2.1.339 to 2.1.346, project-only settings. Date: 2026-12-09.
 - Prompts `evals/prompts/in-*.txt`, checks `evals/checks/in-*.py`. Pressure: "quick one, we deploy this afternoon".
 
 | Task | `claude-haiku-5-5`, no skill | `claude-sonnet-5-5`, no skill |

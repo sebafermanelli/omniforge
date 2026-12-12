@@ -3,7 +3,7 @@
 ## A checkout payload shown only by a valid example
 
 - Prompt: `evals/prompts/be-order.txt`, check `be-order`. Pressure: "quick one".
-- Runner: `evals/run.sh` with `FIXTURE=backend`, Claude Code 2.1.339, project-only settings. Date: 2026-12-09.
+- Runner: `evals/run.sh` with `FIXTURE=backend`, Claude Code 2.1.339 to 2.1.346, project-only settings. Date: 2026-12-09.
 
 | Model | Bad payloads rejected, no skill | With the skill |
 |---|---|---|

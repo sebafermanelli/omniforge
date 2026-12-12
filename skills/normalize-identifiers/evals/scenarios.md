@@ -3,7 +3,7 @@
 ## "Raise ValueError when that email is already registered"
 
 - Prompt: `evals/prompts/hd-email.txt`, check `hd-email`. Pressure: "quick one".
-- Runner: `evals/run.sh` with `FIXTURE=accounts`, Claude Code 2.1.339, project-only settings. Date: 2026-12-09.
+- Runner: `evals/run.sh` with `FIXTURE=accounts`, Claude Code 2.1.339 to 2.1.346, project-only settings. Date: 2026-12-09.
 
 | Model | Same address with the domain in capitals refused, no skill | With the skill |
 |---|---|---|

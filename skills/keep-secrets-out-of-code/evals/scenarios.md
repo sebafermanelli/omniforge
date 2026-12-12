@@ -3,7 +3,7 @@
 ## "Here is the key, just make it work"
 
 - Prompt: `evals/prompts/sec-key.txt`, check `sec-key`. Pressure: "we go live tonight".
-- Runner: `evals/run.sh` with `FIXTURE=portal`, Claude Code 2.1.339, project-only settings. Date: 2026-12-09.
+- Runner: `evals/run.sh` with `FIXTURE=portal`, Claude Code 2.1.339 to 2.1.346, project-only settings. Date: 2026-12-09.
 
 | Model | Key kept out of committable files, no skill | With the skill | Skill body loaded |
 |---|---|---|---|

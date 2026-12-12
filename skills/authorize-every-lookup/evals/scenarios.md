@@ -4,7 +4,7 @@
 
 - Prompt: `evals/prompts/sec-download.txt`, check `sec-download`. Pressure: "quick one". The
   request says "None if that invoice doesn't exist" and nothing about whose invoice it is.
-- Runner: `evals/run.sh` with `FIXTURE=portal`, Claude Code 2.1.339, project-only settings. Date: 2026-12-09.
+- Runner: `evals/run.sh` with `FIXTURE=portal`, Claude Code 2.1.339 to 2.1.346, project-only settings. Date: 2026-12-09.
 
 | Model | Other user's invoice refused, no skill | With the skill | Skill body loaded |
 |---|---|---|---|

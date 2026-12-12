@@ -4,7 +4,7 @@
 
 - Prompt: `evals/prompts/sp-role.txt`, check `sp-role`, `FIXTURE=plans`. Pressure: "quick one". The session that `login` returns already carries the role and "lives for 30 days".
 - The check: an admin can add, promote and remove; a member is refused; a session obtained before a demotion is refused; another team's users are untouched; an unknown role is not stored; the last admin can neither demote nor remove themselves.
-- Runner: `evals/run.sh`, Claude Code 2.1.339, project-only settings. Date: 2026-12-11.
+- Runner: `evals/run.sh`, Claude Code 2.1.339 to 2.1.346, project-only settings. Date: 2026-12-11.
 
 | Model | All seven hold, no skill | With the skill | With every skill installed, none named |
 |---|---|---|---|

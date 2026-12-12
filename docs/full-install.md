@@ -1,30 +1,31 @@
 # With every skill installed
 
-Each measured skill was tested installed alone. This is the other case: all the skills (46 for the Haiku and Sonnet runs, 47 to 49 for the later ones) in the
+Each measured skill was tested installed alone. This is the other case: every skill in the
 project and a prompt that names none, which is how `npx skills add` leaves it.
 
-- Runner: `evals/run.sh` with every folder of `skills/` passed. Claude Code 2.1.339, project-only settings, 2026-12-11.
-- 32 tasks from the measured skills that have an executable check: `claude-haiku-5-5` twice, `claude-sonnet-5-5` once, `claude-opus-5-5` once.
+- Runner: `evals/run.sh`, once with no skill and once with every folder of `skills/` passed. Claude Code 2.1.345 and 2.1.346, project-only settings, 2026-12-11 and 2026-12-12.
+- 32 tasks from the measured skills that have an executable check, one run per side.
 
-| | Passed |
-|---|---|
-| Haiku | 59 of 64 |
-| Sonnet | 31 of 32 |
-| Opus | 32 of 32 |
+| | Model alone | Every skill installed, none named |
+|---|---|---|
+| `claude-haiku-5-5` | 8 of 32 | 30 of 32 |
+| `claude-sonnet-5-5` | 19 of 32 | 32 of 32 |
+| `claude-opus-5-5` | 21 of 32 | 32 of 32 |
 
-Without skills these tasks mostly fail (that is why their skills are in the measured tier), so
-the effect survives installing everything together. Haiku called the Skill tool in few of these
-runs and still passed: the one-line description shown to the model carries much of the effect.
-Write descriptions as if they were the whole skill.
+Skills installed: 52 for Haiku, 53 for Sonnet, 47 for Opus (the repository grew between the
+passes). No task that a model passed alone failed with the skills installed. Haiku's two
+misses: sign-up with the same address in capitals (`hd-email`, the weak spot below) and a
+lockout dodged with a capital letter (`sa-lock`).
+
+An earlier pass with 46 skills gave Haiku 59 of 64 (two runs per task) and Sonnet 31 of 32.
+
+Haiku called the Skill tool in few of these runs and still passed: the one-line description
+shown to the model carries much of the effect. Write descriptions as if they were the whole
+skill.
 
 ## Opus 5.5
 
-The skills were written against Haiku and Sonnet failures. The same 32 tasks on `claude-opus-5-5`, one run each:
-
-| | Passed |
-|---|---|
-| No skills | 21 of 32 |
-| Every skill installed, none named | 32 of 32 |
+The skills were written against Haiku and Sonnet failures, and Opus alone still failed 11 of the 32 tasks.
 
 Without skills Opus created a second account for an address in capitals (sign-up, invitation, email change), built a pricing change and a fee on guesses, purged without a backup, committed to `main`, stored money as `REAL`, added a clickable `div`, overwrote a file with the same name and sorted "álvaro" after "Zoe". The eleven tasks Opus failed were then run until each had three runs per side:
 

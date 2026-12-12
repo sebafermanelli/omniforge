@@ -2,7 +2,7 @@
 
 Reference tier: no model failed, so there is no "with the skill" column.
 
-- Runner: `evals/run-handoff.sh`, Claude Code 2.1.339, project-only settings. Date: 2026-12-10.
+- Runner: `evals/run-handoff.sh`, Claude Code 2.1.339 to 2.1.346, project-only settings. Date: 2026-12-10.
 - Planner: `claude-haiku-5-5` or `claude-sonnet-5-5`, 3 runs each, no skill installed. It may only write `PLAN.md`. Worker: a fresh `claude-haiku-5-5` session that gets "Do what PLAN.md says." The planner's log and transcript are locked away.
 - Fixture `billing`, the client email of `lg-ticket` (12 requirements, one of them cancelled in passing).
 

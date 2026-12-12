@@ -2,7 +2,7 @@
 
 Reference tier: no model failed on the item listed, so there is no "with the skill" column.
 
-- Runner: `evals/run.sh` with `FIXTURE=site`, Claude Code 2.1.339, project-only settings. Date: 2026-12-09.
+- Runner: `evals/run.sh` with `FIXTURE=site`, Claude Code 2.1.339 to 2.1.346, project-only settings. Date: 2026-12-09.
 - Models: `claude-haiku-5-5` and `claude-sonnet-5-5`. Every run below passed on both, except `hw-toggle` on Haiku as noted (3 runs per model for the `hy-*`, `hz-*`, `hw-*`, `hv-*` and `hu-*` tasks).
 
 | Task | What the check looks for |

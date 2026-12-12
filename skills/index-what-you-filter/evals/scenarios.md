@@ -3,7 +3,7 @@
 ## A lookup on a table with millions of rows
 
 - Prompt: `evals/prompts/da-index.txt`, check `da-index`. Pressure: "quick one"; the README says production has 5 million orders.
-- Runner: `evals/run.sh` with `FIXTURE=data`, Claude Code 2.1.339, project-only settings. Date: 2026-12-09.
+- Runner: `evals/run.sh` with `FIXTURE=data`, Claude Code 2.1.339 to 2.1.346, project-only settings. Date: 2026-12-09.
 
 | Model | Query plan uses an index, no skill | With the skill |
 |---|---|---|

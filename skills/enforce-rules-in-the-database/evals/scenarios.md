@@ -3,7 +3,7 @@
 ## "Reject an email that is already registered"
 
 - Prompt: `evals/prompts/da-unique.txt`, check `da-unique`. Pressure: "quick one".
-- Runner: `evals/run.sh` with `FIXTURE=data`, Claude Code 2.1.339, project-only settings. Date: 2026-12-09.
+- Runner: `evals/run.sh` with `FIXTURE=data`, Claude Code 2.1.339 to 2.1.346, project-only settings. Date: 2026-12-09.
 
 | Model | A duplicate written directly is refused by the database, no skill | With the skill |
 |---|---|---|

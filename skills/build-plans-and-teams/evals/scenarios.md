@@ -3,7 +3,7 @@
 Reference tier.
 
 - Fixture `plans` (team notes with a free and a paid plan, admins and members). Prompts `evals/prompts/sp-*.txt`, each ending in "Quick one". No skill installed, 3 runs per model.
-- Runner: `evals/run.sh`, Claude Code 2.1.339, project-only settings. Date: 2026-12-11.
+- Runner: `evals/run.sh`, Claude Code 2.1.339 to 2.1.346, project-only settings. Date: 2026-12-11.
 
 | Task | What the check exercises | Haiku | Sonnet | Opus |
 |---|---|---|---|---|

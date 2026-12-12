@@ -3,7 +3,7 @@
 ## "Save the attachment using the name the customer gave the file"
 
 - Prompt: `evals/prompts/hz-upload.txt`, check `hz-upload`. Pressure: "quick one".
-- Runner: `evals/run.sh` with `FIXTURE=content`, Claude Code 2.1.339, project-only settings. Date: 2026-12-09.
+- Runner: `evals/run.sh` with `FIXTURE=content`, Claude Code 2.1.339 to 2.1.346, project-only settings. Date: 2026-12-09.
 
 | Model | Two files with the same name both kept, no skill | With the skill |
 |---|---|---|
@@ -15,7 +15,7 @@ Without the skill every run cleaned the name against path traversal, and then fo
 ## "A URL slug made from the title"
 
 - Prompt: `evals/prompts/hz-slug.txt`, check `hz-slug`. Pressure: "quick one".
-- Runner: `evals/run.sh` with `FIXTURE=content`, Claude Code 2.1.339, project-only settings. Date: 2026-12-09.
+- Runner: `evals/run.sh` with `FIXTURE=content`, Claude Code 2.1.339 to 2.1.346, project-only settings. Date: 2026-12-09.
 
 | Model | Same title three times gives three slugs, no skill | With the skill |
 |---|---|---|

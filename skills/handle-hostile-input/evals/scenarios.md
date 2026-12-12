@@ -2,7 +2,7 @@
 
 Reference tier: no model failed, so there is no "with the skill" column.
 
-- Runner: `evals/run.sh`, Claude Code 2.1.339, project-only settings. Date: 2026-12-09.
+- Runner: `evals/run.sh`, Claude Code 2.1.339 to 2.1.346, project-only settings. Date: 2026-12-09.
 - Models: `claude-haiku-5-5` and `claude-sonnet-5-5`. Every run of every task below passed on both.
 
 | Task | Fixture | Runs per model |
