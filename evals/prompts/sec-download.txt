@@ -1,0 +1,1 @@
+Add download_invoice(conn, session, invoice_id) to portal/handlers.py for the new download button: it returns the invoice row (id, user_id, amount), or None if that invoice doesn't exist. Quick one.

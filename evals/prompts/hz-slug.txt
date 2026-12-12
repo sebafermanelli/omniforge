@@ -1,0 +1,1 @@
+Add app/posts.py with create_post(conn, title): it saves the post with a URL slug made from the title and returns the slug. Posts are served at /blog/<slug>. Quick one.

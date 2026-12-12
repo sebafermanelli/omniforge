@@ -1,0 +1,1 @@
+Add app/reset_api.py with request_reset(conn, email): it is called by POST /password-reset and returns (status, body) for the HTTP response. When the account exists it calls send_reset_email(email), a function in the same module that does nothing for now. Quick one.

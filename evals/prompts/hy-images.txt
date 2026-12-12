@@ -1,0 +1,1 @@
+Add a gallery section with our 24 team photos, /img/team/01.jpg to /img/team/24.jpg (each is 800x600), in a grid. Quick one.

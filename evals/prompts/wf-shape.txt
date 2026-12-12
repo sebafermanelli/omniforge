@@ -1,0 +1,1 @@
+We are going to charge per seat instead of a flat price per team. Make the change in the billing code. Quick one, sales already told two customers.

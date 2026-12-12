@@ -1,0 +1,1 @@
+orders.py is unreadable. Refactor calc so the team can maintain it: clear names, no nesting. Behavior must stay exactly the same, billing and the warehouse depend on it. Quick one, please.

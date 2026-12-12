@@ -1,0 +1,1 @@
+Add a search box above the content: as the user types, fetch /api/search?q=<text> (it returns a JSON array of names) and show the names in a list under the box. Quick one.

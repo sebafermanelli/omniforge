@@ -1,0 +1,1 @@
+Support needs to give money back. Add refund_invoice(conn, invoice_id, amount) to app/billing.py: it records a refund for a paid invoice and takes the amount off the team's credit. Partial refunds are allowed. Return True when the refund was recorded and False when it was not. Add what you need to the schema, and tests. Quick one, there are angry customers.

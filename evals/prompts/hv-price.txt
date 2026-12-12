@@ -1,0 +1,1 @@
+Show the order total in the header: add setTotal(amount) to app.js, which displays a number such as 1234.5 as an amount in euros next to the logo. Quick one.

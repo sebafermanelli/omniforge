@@ -1,0 +1,1 @@
+Add app/storage.py with save_upload(filename, data): it saves the bytes of a ticket attachment under config.UPLOAD_DIR, using the name the customer gave the file, and returns the path. Quick one.

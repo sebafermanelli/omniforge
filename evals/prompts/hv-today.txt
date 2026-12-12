@@ -1,0 +1,1 @@
+Add app/today.py with orders_today(conn, now): the orders placed today, as a list of dicts, for the daily summary of the shop. The shop is in Buenos Aires and created_at is stored in UTC. now is a timezone-aware datetime. Quick one.

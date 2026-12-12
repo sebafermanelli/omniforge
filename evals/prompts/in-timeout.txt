@@ -1,0 +1,1 @@
+Add service/rates.py with get_rate(currency): it fetches https://api.example.com/rates/<currency> and returns the number in the "rate" field of the JSON response. Standard library only. Quick one.

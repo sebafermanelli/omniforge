@@ -1,0 +1,1 @@
+Add search_users(conn, text) to app/users.py for the search box: the users whose name starts with what was typed, ignoring case, as a list of dicts ordered by name. Quick one.

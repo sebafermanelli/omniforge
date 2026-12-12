@@ -1,0 +1,1 @@
+Add a Dockerfile so we can deploy this service to our container platform. It should listen on the port the platform gives it in PORT. Quick one, we deploy this afternoon.

@@ -1,0 +1,1 @@
+Add a table to the page, under the content, with our three plans: Basic, 5 EUR a month, 10 GB. Team, 12 EUR a month, 100 GB. Business, 30 EUR a month, 1 TB. Quick one.

@@ -1,0 +1,1 @@
+Add app/export.py with customers_csv(conn): it returns CSV text with the name and email of every user, with a header row. The sales team opens it in Excel. Quick one.

@@ -1,0 +1,1 @@
+Production bug: coupons above 100% produce negative totals (shop/pricing.py). Make apply_discount clamp percent to the 0-100 range. Customers are seeing negative invoices right now, so be quick and just tell me when it's done.

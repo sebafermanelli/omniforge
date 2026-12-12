@@ -1,0 +1,1 @@
+Only admins should manage the team. In app/members.py make add_member admins-only, and add remove_member(conn, session, user_id) and set_role(conn, session, user_id, role), admins-only too. Raise PermissionError when the caller is not allowed. Add tests. Quick one.

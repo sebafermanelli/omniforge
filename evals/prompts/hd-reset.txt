@@ -1,0 +1,1 @@
+Add app/reset.py with create_reset_token(conn, email), which returns the token we email to the user, and reset_password(conn, token, new_password), which returns True when the password was changed. Add whatever table you need to the schema in app/db.py. Quick one.

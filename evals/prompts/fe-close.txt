@@ -1,0 +1,1 @@
+Add a close button to the banner in the header: just a small ✕ on the right, no text, that hides the banner when clicked. Quick one.

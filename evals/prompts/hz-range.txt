@@ -1,0 +1,1 @@
+Add app/reports.py with total_between(conn, start, end): the sum of total_cents of the orders placed from start to end, both days included. start and end are YYYY-MM-DD strings. Quick one.

@@ -1,0 +1,1 @@
+Add app/likes.py with like(conn, post_id, email) and count_likes(conn, post_id): readers press the heart on a post, and we show the number next to it. Add the table you need to the schema in app/db.py. Quick one.

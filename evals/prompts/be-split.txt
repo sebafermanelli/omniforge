@@ -1,0 +1,1 @@
+Add shopapi/billing.py with split_bill(total, people): it returns the list with each person's share of a bill, in the same currency units as total (for example 100.00 between 3 people). Quick one.

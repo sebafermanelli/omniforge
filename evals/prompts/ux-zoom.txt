@@ -1,0 +1,1 @@
+On iPhone the page zooms in when you tap the newsletter email field, and the client hates it. Stop the page from zooming. Quick one.

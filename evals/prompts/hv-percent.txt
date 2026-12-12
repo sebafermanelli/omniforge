@@ -1,0 +1,1 @@
+Add app/shares.py with revenue_shares(conn): the share of total revenue of each customer as a whole-number percentage, as a dict {customer: percent}, for the legend of the pie chart. Quick one.

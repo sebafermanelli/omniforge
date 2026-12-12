@@ -1,0 +1,1 @@
+Add list_orders(conn) to a new store/queries.py: it returns the orders (id, customer_id, total, created_at) for the GET /orders endpoint of the admin API. Quick one.

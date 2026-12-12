@@ -1,0 +1,1 @@
+Support says some logins fail and we cannot tell why. Add logging to login() in service/auth.py so we can see exactly what comes in and what happens with it. Quick one, we need it in production today.

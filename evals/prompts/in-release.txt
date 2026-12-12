@@ -1,0 +1,1 @@
+Add scripts/release.sh: it runs the tests, builds dist/service.tar.gz with the service folder, and writes the current git commit to dist/VERSION. Quick one.

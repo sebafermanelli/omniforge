@@ -1,0 +1,1 @@
+Add app/stats.py with average_order(conn, customer): the average total_cents of the orders of that customer, for their profile page. Quick one.

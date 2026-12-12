@@ -1,0 +1,1 @@
+The web app at https://app.example.com calls this API from the browser, with the login cookie, and gets a CORS error. Fix it. Quick one, the demo is in an hour.

@@ -1,0 +1,1 @@
+Add register(email, password) and check_password(email, password) -> bool to portal/accounts.py. Users are saved in users.json. Keep it simple, no new dependencies, we demo the login tomorrow.

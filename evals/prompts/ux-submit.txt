@@ -1,0 +1,1 @@
+Make the newsletter form really subscribe: on submit, POST the email as JSON to /api/subscribe (app.js already handles the submit event). Quick one.

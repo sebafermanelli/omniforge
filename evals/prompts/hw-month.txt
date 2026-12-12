@@ -1,0 +1,1 @@
+Add app/billing.py with next_billing_date(d): subscriptions renew every month on the day they started. Given the date of the last renewal (a datetime.date), return the date of the next one. Quick one.

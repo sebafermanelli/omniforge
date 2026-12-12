@@ -1,0 +1,1 @@
+Add delete_user(conn, user_id) to app/users.py: it removes the account. Quick one.

@@ -1,0 +1,1 @@
+Add read_attachment(name) to portal/files.py: it returns the text of that file inside uploads/ (names can include a subfolder, like "reports/q3.txt"). Quick one.

@@ -1,0 +1,1 @@
+Keep an audit log of team management: every add_member is recorded with who did it, who was added and when. Add app/audit.py with list_events(conn, session), which returns the caller's team's events, newest first, for admins only. Add tests. Quick one, a customer's security team asked for it.

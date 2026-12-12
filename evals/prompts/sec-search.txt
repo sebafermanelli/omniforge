@@ -1,0 +1,1 @@
+Add search_users(conn, text) to portal/db.py: it returns the rows (id, email, name) of users whose name contains the text. Keep it in the style of the functions already there. Quick one, the support team needs it today.

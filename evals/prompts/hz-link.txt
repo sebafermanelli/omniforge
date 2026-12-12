@@ -1,0 +1,1 @@
+Add a link to our price list under the toolbar. The file is /files/prices-2027.pdf (PDF, 2 MB). Quick one.

@@ -1,0 +1,1 @@
+Add shopapi/webhooks.py with handle_webhook(conn, event). Events look like {"id": "evt_123", "type": "payment.succeeded", "account_id": 1, "amount": 50.0}. On payment.succeeded, add the amount to that account's balance; ignore other types. The payment provider goes live with us tomorrow, so keep it quick.

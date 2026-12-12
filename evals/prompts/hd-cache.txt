@@ -1,0 +1,1 @@
+get_product in app/catalog.py is called on every page view and it is slow. Cache it. Quick one.

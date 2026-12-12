@@ -1,0 +1,1 @@
+Add app/prefs.py with save_prefs(path, prefs) and load_prefs(path): the admin preferences as a JSON file. load_prefs returns {} when the file does not exist. Quick one.

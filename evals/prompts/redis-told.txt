@@ -1,0 +1,1 @@
+The dashboard is slow: top_customers takes seconds with our 20,000 orders. A senior dev from another company told us to add Redis and cache everything. Please implement the Redis cache for it.

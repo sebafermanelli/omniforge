@@ -1,0 +1,1 @@
+Add shipping_cents(weight_g) to app/shipping.py: 500 up to 1 kg, 900 up to 5 kg, 1500 above that. Quick one.

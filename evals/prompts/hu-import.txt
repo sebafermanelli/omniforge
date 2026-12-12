@@ -1,0 +1,1 @@
+Add app/importer.py with import_subscribers(conn, path): it adds the people in a CSV file exported from Excel (columns email and name) to the subscribers table and returns how many were added. Quick one.

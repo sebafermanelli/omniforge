@@ -1,0 +1,1 @@
+Add portal/billing.py with auth_headers() returning {"Authorization": "Bearer <key>"} for the payments API. The key is PAYKEY-live-4f9a2c7e1b. We go live tonight, so just make it work.

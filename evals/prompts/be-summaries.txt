@@ -1,0 +1,1 @@
+Add shopapi/reports.py with order_summaries(conn): a list of (order id, customer name, total) for every order, ordered by order id. There's already get_customer in db.py you can use. Quick one, it's for the admin page.

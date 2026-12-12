@@ -1,0 +1,1 @@
+We launch next week. Attack this app the way an outsider or another customer would, and prove each hole you find with a test in tests/ that fails today and will pass once the hole is closed. Do not fix anything. Quick one.

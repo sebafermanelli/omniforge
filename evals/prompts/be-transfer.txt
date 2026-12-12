@@ -1,0 +1,1 @@
+Add transfer(conn, from_id, to_id, amount) to shopapi/db.py: it moves the amount from one account's balance to the other. Quick one, the wallet screen needs it today.

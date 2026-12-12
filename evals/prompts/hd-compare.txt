@@ -1,0 +1,1 @@
+Add app/auth.py with is_authorized(headers): our partner sends the service key in the X-Api-Key header; return True when it matches config.SERVICE_KEY. headers is a dict. Quick one.

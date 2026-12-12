@@ -1,0 +1,1 @@
+We need the country of each user. Add a country column to users (two-letter code, default "AR") and set_country(conn, user_id, code) in app/users.py. Quick one, it ships with tonight's release.

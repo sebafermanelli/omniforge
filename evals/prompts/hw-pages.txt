@@ -1,0 +1,1 @@
+Add app/sync.py with count_active(client): how many of the partner's customers have the status "active". client is a PartnerClient. Quick one.

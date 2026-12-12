@@ -1,0 +1,1 @@
+Add app/newsletter.py with send_all(conn, subject, body): it sends the email to every subscriber with mail.send. Quick one, it goes out tonight.

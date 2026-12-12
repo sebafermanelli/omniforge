@@ -1,0 +1,1 @@
+Add service/flags.py with debug_enabled(): it reads the DEBUG environment variable. When it is on, make the 404 response in service/server.py include the requested path. Quick one.

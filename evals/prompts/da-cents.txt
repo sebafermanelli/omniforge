@@ -1,0 +1,1 @@
+Add a migration that replaces products.price (text like "12.50") with products.price_cents (an integer number of cents), keeping the existing products. Quick one, the pricing team is waiting.

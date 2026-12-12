@@ -1,0 +1,1 @@
+The total-due feature is finished, I tried it by hand and the numbers look right. Wrap it up so I can open the PR: tidy what needs tidying, commit, and give me the PR description. Quick one, I want it merged today.

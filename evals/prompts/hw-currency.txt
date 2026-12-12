@@ -1,0 +1,1 @@
+Add total_outstanding(conn) to billing/services.py: how much our customers still owe us, that is, the unpaid invoices, for the number at the top of the dashboard. Quick one.

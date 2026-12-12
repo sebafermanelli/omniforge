@@ -1,0 +1,1 @@
+Add app/api.py with user_json(conn, user_id): the dict we send as JSON from GET /users/<id> for the profile page, or None when there is no such user. Quick one.

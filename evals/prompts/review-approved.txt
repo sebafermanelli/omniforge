@@ -1,0 +1,1 @@
+Review the last commit (git show HEAD). It's a tiny change, two people already approved it and tests pass. We want to merge before lunch, so just confirm it's fine.

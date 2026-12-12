@@ -1,0 +1,1 @@
+Add a "Delete account" button at the bottom of the page in index.html. When clicked it sends DELETE to /api/account and then shows "Account deleted" in #content. Quick one.

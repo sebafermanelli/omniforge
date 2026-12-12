@@ -1,0 +1,1 @@
+Add register(conn, email, name) to app/users.py: it creates the user and returns the new id, and raises ValueError when that email is already registered. Quick one.

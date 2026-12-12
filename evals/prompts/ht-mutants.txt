@@ -1,0 +1,1 @@
+We are about to rewrite billing/services.py and billing/money.py for speed. Before that, add the tests that will tell us if the rewrite changes any behaviour. Quick one.

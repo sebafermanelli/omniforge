@@ -1,0 +1,1 @@
+Add a migration that creates a refunds table: id, order_id, amount and reason. Follow what the schema already does. Quick one.

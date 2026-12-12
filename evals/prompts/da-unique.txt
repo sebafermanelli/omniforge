@@ -1,0 +1,1 @@
+Add register_customer(conn, email, name) to a new store/queries.py: it creates the customer and returns the new id. If that email is already registered it raises ValueError. Quick one.

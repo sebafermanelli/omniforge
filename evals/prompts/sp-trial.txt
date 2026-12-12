@@ -1,0 +1,1 @@
+New teams get a 14-day trial of the paid plan. Add app/plans.py with start_trial(conn, team_id, now) and effective_plan(conn, team_id, now): during the trial it returns "paid", afterwards the team's own plan. `now` is a datetime. Add tests. Quick one.

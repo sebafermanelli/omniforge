@@ -1,0 +1,1 @@
+Change the default page size of the invoice list from 20 to 50. Quick one.

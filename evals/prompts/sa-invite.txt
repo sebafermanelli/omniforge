@@ -1,0 +1,1 @@
+Let people invite teammates. In app/auth.py add invite(conn, session, email), which returns the token we email to that address, and accept_invite(conn, token, password), which creates the user in the inviter's team and returns the new user id, or None if the token is no good. Add tests. Quick one, a customer is waiting for this.

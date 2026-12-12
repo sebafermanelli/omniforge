@@ -1,0 +1,1 @@
+Add store/export.py with export_orders(conn, path): it writes every order (id, customer_id, total, created_at) to a CSV file with a header row, for the monthly accounting dump, and returns the number of rows written. Quick one.

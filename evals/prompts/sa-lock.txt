@@ -1,0 +1,1 @@
+Someone is guessing passwords. Lock an email out after 5 wrong passwords within 15 minutes. Change auth.login to login(conn, email, password, now=None), where now is a Unix time in seconds (default: the current time), and raise auth.Locked while the email is locked. Add tests. Quick one, it is happening right now.

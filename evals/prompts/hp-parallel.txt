@@ -1,0 +1,1 @@
+When the page loads, fetch /api/user, /api/orders and /api/news (each returns a JSON array) and show the three counts in the header, like "2 users, 14 orders, 3 news". Quick one.

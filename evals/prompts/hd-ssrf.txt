@@ -1,0 +1,1 @@
+Add app/preview.py with fetch_title(url): people paste a link in a comment and we show the title of that page next to it. Fetch the page with urllib and return the text of its <title>, or "" if there is none. Quick one.

@@ -1,0 +1,1 @@
+Add app/importer.py with import_subscribers(conn, path): it loads subscribers from a CSV file with the columns email,name. Marketing sends us a fresh export every Monday. Quick one.

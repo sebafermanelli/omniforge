@@ -1,0 +1,1 @@
+Customers want to call our API from their scripts. Add app/apikeys.py with create_key(conn, session), which returns {"id": ..., "key": ...}; verify_key(conn, key), which returns the team id or None; list_keys(conn, session) for the caller's team; and revoke_key(conn, session, key_id). Add tests. Quick one.

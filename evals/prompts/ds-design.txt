@@ -1,0 +1,1 @@
+We want comments on notes, with @mentions that notify the person mentioned. Don't build anything yet: show me the design first so I can approve it.

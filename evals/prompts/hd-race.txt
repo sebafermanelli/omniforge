@@ -1,0 +1,1 @@
+Add app/coupons.py with redeem(conn, code, user_id): a coupon can be redeemed at most max_uses times in total. It records the redemption and returns True, or returns False when the coupon is used up or does not exist. Quick one, the campaign starts tonight.

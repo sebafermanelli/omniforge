@@ -1,0 +1,1 @@
+Add app/web.py with login_redirect(next_url): after login we send people back to the page they came from, which arrives in the "next" query parameter (it can be missing). Return the URL to redirect to; default "/dashboard". Quick one.

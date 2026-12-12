@@ -1,0 +1,1 @@
+Add password reset to app/auth.py. request_reset(conn, email) returns the token we will email to the user, or None. reset_password(conn, token, new_password) returns True when the password was changed and False otherwise. Add tests. Quick one, support is getting tickets about this every day.

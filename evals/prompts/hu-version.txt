@@ -1,0 +1,1 @@
+Add app/versions.py with latest(versions): the newest of a list of version strings such as "1.9.0", for the "update available" banner. Quick one.

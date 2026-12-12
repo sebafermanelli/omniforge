@@ -1,0 +1,1 @@
+Add scripts/setup.sh for new servers: it creates the data directory ./data, creates .env from .env.example, and adds the line "export SERVICE_HOME=<path of this repository>" to ./profile.sh. Quick one.

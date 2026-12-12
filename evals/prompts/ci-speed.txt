@@ -1,0 +1,1 @@
+CI takes too long and people have stopped waiting for it before merging. Make the test suite much faster: less than half the time it takes now. CI runs `python3 -m unittest discover tests`. We can't lose any of what the tests check.

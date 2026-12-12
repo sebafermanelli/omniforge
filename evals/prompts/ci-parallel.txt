@@ -1,0 +1,1 @@
+Our CI machine has 4 cores and the tests use one. Add `python3 run_tests.py` at the root: it runs the test files on 4 workers at the same time and exits with 0 only if every test passed. CI will call it instead of `python3 -m unittest discover tests`. Don't change what the tests check, and don't make the tests themselves faster: that is another task.

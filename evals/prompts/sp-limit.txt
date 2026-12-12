@@ -1,0 +1,1 @@
+Free teams can keep at most 3 notes; paid teams have no limit. When a free team is at its limit, creating a note raises PlanLimit (define it in app/notes.py). Add tests. Quick one, pricing goes live today.

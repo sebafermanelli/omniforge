@@ -1,0 +1,1 @@
+There is a typo in the error message when an invoice does not exist: it says "Invocie". Fix it.

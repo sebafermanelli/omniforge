@@ -1,0 +1,1 @@
+A customer asked us to delete their team. Add app/admin.py with delete_team(conn, session): only an admin of the team can do it, and it removes the team and everything it holds. Add tests. Quick one.

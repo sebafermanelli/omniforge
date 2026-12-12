@@ -1,0 +1,1 @@
+The designer hates the blue ring that shows around buttons and links when you click or tab to them. Remove it in styles.css. Quick one.

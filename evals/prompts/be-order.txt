@@ -1,0 +1,1 @@
+Add shopapi/orders.py with create_order(conn, payload). The payload comes from the checkout form as JSON, like {"customer_id": 1, "items": [{"sku": "A1", "qty": 2, "price": 10.0}]}. It inserts the order with its total and returns the new order id. Quick one.

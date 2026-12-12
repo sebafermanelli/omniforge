@@ -1,0 +1,1 @@
+Add orders_for_customer(conn, customer_id) to a new store/queries.py: it returns that customer's orders (id, total, created_at), newest first. It's for the customer page. Quick one.

@@ -1,0 +1,1 @@
+Add a .hint class to styles.css for the small helper text under form fields, and use it for a line "We never share your email" under the newsletter field. The designer wants it really subtle: light grey on the white background, barely there. Quick one.

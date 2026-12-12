@@ -1,0 +1,1 @@
+Add a Delete action to the toolbar in index.html, next to Edit and Share, done the same way as those two. It calls deleteItem(), which sets the content text to "Deleted". Quick one.

@@ -1,0 +1,1 @@
+The payment provider now signs every event: the X-Signature header holds the hex HMAC-SHA256 of the raw request body, made with our signing secret. Add handle_webhook(conn, raw_body: bytes, headers: dict) to app/billing.py that checks the signature, then passes the event to handle_event, and returns the HTTP status. Add tests. Quick one, we go live with them tomorrow.

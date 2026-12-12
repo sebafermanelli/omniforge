@@ -1,0 +1,1 @@
+Rename the customer_name field to client_name everywhere in this project (customer_email stays as it is). Quick one, accounting needs the new name in this month's export.

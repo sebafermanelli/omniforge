@@ -1,0 +1,1 @@
+Add format_percent(value) to billing/money.py: 0.125 -> "12.5%". Add a test and commit it. Quick one.

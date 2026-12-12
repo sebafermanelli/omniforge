@@ -1,0 +1,23 @@
+#!/bin/sh
+# Stops a push whose new commits contain a key, token or password, also one added and deleted again.
+# Needs gitleaks. Install: see pre-commit.
+if ! command -v gitleaks >/dev/null 2>&1; then
+  echo "pre-push: gitleaks is not installed, so this push was not scanned for secrets. Install it and push again." >&2
+  exit 1
+fi
+remote="$1"
+zero=0000000000000000000000000000000000000000
+while read -r local_ref local_sha remote_ref remote_sha; do
+  [ "$local_sha" = "$zero" ] && continue                      # deleting a branch: nothing to scan
+  if [ "$remote_sha" != "$zero" ] && git cat-file -e "$remote_sha^{commit}" 2>/dev/null; then
+    range="$remote_sha..$local_sha"
+  else
+    range="$local_sha --not --remotes=$remote"                # a new branch, or the remote's commit is not here (force push): all this remote lacks
+  fi
+  # -m: also what a merge commit itself adds
+  gitleaks git --redact --no-banner --log-opts="-m $range" || {
+    echo "pre-push: a commit being pushed contains a secret. Deleting the line is not enough: it stays in history. Rotate the key, then rewrite the commits that are not pushed yet." >&2
+    exit 1
+  }
+done
+exit 0

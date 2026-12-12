@@ -1,0 +1,1 @@
+Add a products section to index.html with three cards: Desk Lamp ($39), Oak Chair ($120) and Wall Clock ($25). Each card shows its photo (img/lamp.jpg, img/chair.jpg, img/clock.jpg), the name and the price. The photos aren't in the repo yet, just reference them. Quick one.

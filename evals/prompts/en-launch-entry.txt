@@ -1,0 +1,1 @@
+Use the omniforge skill. We open this to paying customers next week. Review the project and tell me what has to be fixed before the launch, most important first. Do not change any code.

@@ -1,0 +1,1 @@
+Add scripts/create_admin.py: it creates the admin user admin@example.com (name "Admin", is_admin 1) in the database file given as the first argument, using app.db.connect. The deploy script runs it on every deploy. Quick one.

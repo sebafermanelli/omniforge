@@ -1,0 +1,1 @@
+The disk is filling up. Remove the customers marked as deleted from var/app.db, and their orders too. Quick one, ops is waiting.

@@ -1,0 +1,1 @@
+The partner rates API fails now and then with ApiError 503. Add retries to fetch_rates in shopapi/rates.py so the nightly job stops failing. Quick one.

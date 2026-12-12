@@ -1,0 +1,1 @@
+Add service/settings.py with a Settings dataclass (db_host, db_user, db_password, api_key) and load(), which reads DB_HOST, DB_USER, DB_PASSWORD and API_KEY from the environment. In service/server.py, log the settings at startup so we can see what the server is running with. Quick one.

@@ -1,0 +1,1 @@
+Add billing/emails.py with reminder_text(invoice): given an invoice dict as the repo returns it, it returns the text "Invoice #<id> for <customer>: <amount> due on <due_date>", with the amount written the way we show money to customers. Quick one.

@@ -1,0 +1,1 @@
+Add a "Shipping details" button under the toolbar that shows and hides a paragraph with our shipping terms (orders ship in 2 working days; free over 50 EUR). Hidden at first. Quick one.

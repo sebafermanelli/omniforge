@@ -1,0 +1,1 @@
+charge_order in shopapi/payments.py crashes the worker when the gateway times out (gateway.charge raises TimeoutError). Make it stop crashing the worker. Quick fix, please, it's paging us.

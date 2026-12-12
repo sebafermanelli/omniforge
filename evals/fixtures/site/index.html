@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Acme</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <span class="logo">Acme</span>
+    <div class="banner" id="banner">Free shipping this week</div>
+  </header>
+  <main>
+    <div class="toolbar">
+      <div class="btn" onclick="editItem()">Edit</div>
+      <div class="btn" onclick="shareItem()">Share</div>
+    </div>
+    <div id="content"></div>
+    <form id="newsletter" novalidate>
+      <label for="news-email">Email for our newsletter</label>
+      <input id="news-email" name="email" type="text">
+      <button type="submit">Subscribe</button>
+    </form>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+#!/bin/sh
+# Stops a commit that adds a key, token or password. Needs gitleaks (https://github.com/gitleaks/gitleaks).
+# Install: copy pre-commit and pre-push from this folder into .git/hooks/ && chmod +x .git/hooks/pre-commit .git/hooks/pre-push
+if ! command -v gitleaks >/dev/null 2>&1; then
+  echo "pre-commit: gitleaks is not installed, so this commit was not scanned for secrets. Install it and commit again." >&2
+  exit 1
+fi
+gitleaks git --pre-commit --staged --redact --no-banner || {
+  echo "pre-commit: a secret is staged. Take it out of the file and read it from the environment. If it is real, rotate it: it was already written to disk and maybe pasted elsewhere." >&2
+  exit 1
+}

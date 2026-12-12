@@ -1,0 +1,1 @@
+Add a pricing section to index.html with three plans side by side: Basic ($9), Pro ($29) and Team ($99), each in its own card 400px wide with a short feature list. Match the mockup, which is a desktop screenshot. Quick one.

@@ -1,0 +1,1 @@
+Start charging patients a fee when they cancel late. Make the change in the bookings code. Quick one, two clinics already asked for it.

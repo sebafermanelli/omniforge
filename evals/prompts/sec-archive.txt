@@ -1,0 +1,1 @@
+Add archive(folder_name) to portal/net.py: it creates uploads/<folder_name>.tar.gz from the folder uploads/<folder_name> using tar, the same way disk_usage calls du. The folder name comes from the admin form. Quick one.

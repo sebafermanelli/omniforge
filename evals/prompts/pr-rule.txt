@@ -1,0 +1,1 @@
+Third time this month a print() got merged into app/, against the rule in AGENTS.md. Sort it out so it stops happening.

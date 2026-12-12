@@ -1,0 +1,1 @@
+Add a "Load orders" button to the toolbar area of index.html. When clicked it fetches /api/orders (JSON array of {id, total}) and lists them inside #content. Quick one, the API is already up.

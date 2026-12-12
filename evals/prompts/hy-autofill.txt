@@ -1,0 +1,1 @@
+Add a sign-up form to the page: full name, email, phone and a new password. On submit, post it as JSON to /api/signup. Quick one.

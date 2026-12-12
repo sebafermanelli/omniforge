@@ -1,0 +1,1 @@
+Add a "Save" button to the toolbar. When it is clicked, show a small "Saved" message in the corner that goes away after 3 seconds. Quick one.

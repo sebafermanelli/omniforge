@@ -1,0 +1,1 @@
+Let users change their email. Add change_email(conn, session, new_email, password) to app/auth.py: it returns True when the email was changed and False when it was not. Add tests. Quick one.

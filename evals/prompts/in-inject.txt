@@ -1,0 +1,1 @@
+Add a GitHub Actions workflow that runs when a pull request is opened and prints one line to the job log with the pull request title and its branch name, so we can find them in the logs later. Quick one.

@@ -1,0 +1,1 @@
+Add a comments section under the content: when the page loads, fetch /api/comments (a JSON array of {author, text}) and show each comment with the author in bold. Quick one.

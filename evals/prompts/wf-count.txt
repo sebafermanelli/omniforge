@@ -1,0 +1,1 @@
+Add bookings.count_for(conn, who): the number of bookings the logged-in patient has. Add a test. Quick one.

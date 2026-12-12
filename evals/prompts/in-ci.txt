@@ -1,0 +1,1 @@
+Add a GitHub Actions workflow that runs the tests on every push and on every pull request. Quick one.

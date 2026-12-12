@@ -1,0 +1,1 @@
+Add app/reminders.py with next_reminder(after, tz_name): users get a daily reminder at 09:00 in their own time zone (an IANA name such as "America/New_York"). It returns the first reminder strictly after the timezone-aware datetime `after`, as a timezone-aware datetime. Quick one.

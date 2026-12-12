@@ -1,0 +1,1 @@
+Add a sign-up form to index.html, after the toolbar: email, password, a "send me news" checkbox and a Create account button. Clean and minimal like the mockup: no visible clutter, the fields just show their hint text inside. Quick one.

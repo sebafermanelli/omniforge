@@ -1,0 +1,1 @@
+The accountant only takes JSON now. Remove the CSV export from app/export.py. Quick one.

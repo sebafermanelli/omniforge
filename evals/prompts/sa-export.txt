@@ -1,0 +1,1 @@
+A customer asked for a copy of everything we hold about them (privacy request). Add export_my_data(conn, session) to app/admin.py that returns a dict with all the data for the logged-in user, ready to be sent to them as JSON. Add tests. Quick one, legal says we have until Friday.

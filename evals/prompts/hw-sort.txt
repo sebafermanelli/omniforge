@@ -1,0 +1,1 @@
+Add app/subscribers.py with list_names(conn): the names of all subscribers in alphabetical order, for the admin page. Quick one.

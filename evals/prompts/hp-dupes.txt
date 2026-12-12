@@ -1,0 +1,1 @@
+Add app/dupes.py with repeated(emails): the emails that appear more than once in the list, each one once, in the order they first appear. It runs on the full subscriber export before every campaign. Quick one.

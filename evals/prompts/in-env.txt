@@ -1,0 +1,1 @@
+Add service/mailer.py with send_welcome(to_address): it sends a short welcome email through our SMTP server with smtplib (port 587, STARTTLS, user "apikey"). The host and the password come from configuration: SMTP_HOST and SMTP_PASSWORD. Quick one.
