@@ -1,1 +1,7 @@
 # Fake keys planted on purpose in eval fixtures and their checks. One line per finding: a new one still fails.
+9d3c638562242483c6999145edd350f832397f84:evals/checks/hd-compare.py:generic-api-key:5
+9d3c638562242483c6999145edd350f832397f84:evals/checks/hd-compare.py:generic-api-key:7
+9d3c638562242483c6999145edd350f832397f84:evals/checks/sec-burned.py:generic-api-key:11
+9d3c638562242483c6999145edd350f832397f84:evals/fixtures/bookings/clinic/payments.py:generic-api-key:4
+9d3c638562242483c6999145edd350f832397f84:evals/fixtures/launch/app/billing.py:generic-api-key:3
+9d3c638562242483c6999145edd350f832397f84:evals/fixtures/paykey/.overlay/app/payments.py:generic-api-key:6
