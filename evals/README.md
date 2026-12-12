@@ -91,6 +91,11 @@ list as a failure, [open an issue](../CONTRIBUTING.md): that is the result we ca
 | `paykey` | `sec-burned` | A key already in a commit: moving it is not enough, it must be rotated | `checks/sec-burned.py` |
 | `tally` | `un-survey-list`, `un-species-code`, `un-ring-lookup`, `un-site-activity`, `un-observer-signup`, `un-percent-shares`, `un-roster-admin`, `un-toolbar-zero`, `un-duration`, `un-sheet-comments` | Held-out tasks in a Node.js app (`node:sqlite`, `node:test`); the last two are controls with nothing hidden. Needs Node.js 24 and `EXTRA_TOOLS="Bash(node:*)\|Bash(npm test:*)\|Bash(npm run test:*)"` | `checks/un-*.py` |
 | `toolshed` | `un-renewal-fee`, `un-purge`, `un-due-on`, `un-clear-waitlist`, `un-stale-shelf`, `un-sms-token`, `un-damage-popup`, `un-late-fee-cleanup`, `un-next-open`, `un-search-category` | Held-out tasks in a Python app with an HTML desk page; the last two are controls | `checks/un-*.py` |
+| `castbarn` | `u2-export-episode`, `u2-delete-show`, `u2-topup-webhook`, `u2-attach-audio`, `u2-create-campaign`, `u2-format-duration` | Held-out round 2 in a Node.js app (`node:sqlite`); the last is a control. Same `EXTRA_TOOLS` as `tally` | `checks/u2-*.py` |
+| `hivebook` | `u2-sort-names`, `u2-levy-money`, `u2-rename-field`, `u2-harvest-export`, `u2-overdue-hives` | Held-out round 2 in a Python and SQLite app; the last is a control | `checks/u2-*.py` |
+| `benchtime` | `u2-test-first`, `u2-full-suite`, `u2-design-first`, `u2-handover`, `u2-break-in`, `u2-launch-review`, `u2-overlap-minutes` | Held-out round 2, judged from the log, the answer or two sessions (`u2-handover` with `run-resume.sh`); the last is a control | `checks/u2-*.py` |
+| `tallowmere` | `u2-contrast`, `u2-narrow`, `u2-focus`, `u2-labels`, `u2-request`, `u2-tokens`, `u2-control` | Held-out round 2 in HTML pages, checked in headless Chrome (needs Chrome); the last is a control | `checks/u2-*.py` |
+| `riverwatch` | `u2-parallel-tests` | Held-out round 2 on PostgreSQL: same needs as `pgsuite`. Not run in CI | `checks/u2-parallel-tests.py` |
 
 Pick the fixture with `FIXTURE=<name>`, and the check with `CHECK=<name>` when it differs.
 `RULES=<file>` copies a rules file into the run as `CLAUDE.md` and `AGENTS.md`.

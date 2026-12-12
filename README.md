@@ -48,17 +48,18 @@ Three ways, and they mix:
 
   | | Model alone | With omniforge |
   |---|---|---|
-  | **16 new tasks the skills never saw, 3 runs each** ([held-out](docs/held-out.md)) | | |
-  | Haiku 5.5 | 11 of 48 | 41 of 48 |
-  | Sonnet 5.5 | 23 of 48 | 48 of 48 |
-  | Opus 5.5 | 28 of 48 | 45 of 48 |
+  | **38 new tasks the skills never saw, one per measured skill, 3 runs each** ([held-out](docs/held-out.md)) | | |
+  | Haiku 5.5 | 41 of 114 | 100 of 114 |
+  | Sonnet 5.5 | 65 of 114 | 104 of 114 |
+  | Opus 5.5 | 74 of 114 | 102 of 114 |
   | **32 tasks the skills were written against, 1 run each** ([details](docs/full-install.md)) | | |
   | Haiku 5.5 | 8 of 32 | 30 of 32 |
   | Sonnet 5.5 | 19 of 32 | 32 of 32 |
   | Opus 5.5 | 21 of 32 | 32 of 32 |
 
-  Trust the first block more. On the new tasks 3 of the 16 sampled skills showed no
-  difference because the models already did it alone, and one helped only one model.
+  Trust the first block more. On the new tasks 7 of the 38 skills showed no difference
+  because the models already did it alone, one could not be measured (`leave-a-trail`), and
+  in two cells Opus did one run worse with the skills.
 
   Copy [`rules/AGENTS.md`](rules/AGENTS.md) into your project's `AGENTS.md` or `CLAUDE.md` so
   the agent opens the skills that match: the one task a small model kept failing (4 of 15)
@@ -149,7 +150,10 @@ Three ways, and they mix:
 
 On [new tasks](docs/held-out.md) `ask-before-you-build`, `keep-secrets-out-of-code` and
 `debug-by-evidence` showed no gap: the three models passed alone. `name-every-dialog` and
-`enforce-rules-in-the-database` failed there on some models and were fixed afterwards.
+`enforce-rules-in-the-database` failed there on some models and were fixed afterwards. In the
+second round `validate-untrusted-input`, `follow-project-conventions`, `verify-before-done` and
+`fit-narrow-screens` showed no gap, and `design-tokens-first` helped only Haiku: Sonnet asked
+which look to use instead of building the page.
 
 **On the larger models** (2026-12-11), the ones many people audit and plan with. Without skills → with them:
 
@@ -202,7 +206,7 @@ ones are not. They claim no measured effect.
 
 ## Why trust a skill here
 
-- **Held-out:** 16 skills drawn at random were run on new tasks in two apps written without
+- **Held-out:** every measured skill was run on a new task in seven apps written without
   access to this repository. [The result](docs/held-out.md), including what showed no difference.
 - **Measured:** `evals/scenarios.md` shows a real task where a model failed without the skill and
   passed with it, with the numbers.
