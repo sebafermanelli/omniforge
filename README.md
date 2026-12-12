@@ -44,21 +44,21 @@ Three ways, and they mix:
   skills that apply and why, and works from there.
 - **Call one skill** by name: "attack this app and prove each hole with a test"
   (`attack-your-own-app`), "wrap this up for the PR" (`finish-the-branch`).
-- **Or name nothing.** With every skill installed and none named, one run per task:
+- **Or name nothing.** With every skill installed and none named:
 
   | | Model alone | With omniforge |
   |---|---|---|
-  | **16 new tasks the skills never saw** ([held-out](docs/held-out.md)) | | |
-  | Haiku 5.5 | 4 of 16 | 14 of 16 |
-  | Sonnet 5.5 | 8 of 16 | 16 of 16 |
-  | Opus 5.5 | 10 of 16 | 15 of 16 |
-  | **32 tasks the skills were written against** ([details](docs/full-install.md)) | | |
+  | **16 new tasks the skills never saw, 3 runs each** ([held-out](docs/held-out.md)) | | |
+  | Haiku 5.5 | 11 of 48 | 41 of 48 |
+  | Sonnet 5.5 | 23 of 48 | 48 of 48 |
+  | Opus 5.5 | 28 of 48 | 45 of 48 |
+  | **32 tasks the skills were written against, 1 run each** ([details](docs/full-install.md)) | | |
   | Haiku 5.5 | 8 of 32 | 30 of 32 |
   | Sonnet 5.5 | 19 of 32 | 32 of 32 |
   | Opus 5.5 | 21 of 32 | 32 of 32 |
 
-  Trust the first block more. On the new tasks 4 of the 16 sampled skills showed no
-  difference, three of them because every model already did it alone.
+  Trust the first block more. On the new tasks 3 of the 16 sampled skills showed no
+  difference because the models already did it alone, and one helped only one model.
 
   Copy [`rules/AGENTS.md`](rules/AGENTS.md) into your project's `AGENTS.md` or `CLAUDE.md` so
   the agent opens the skills that match: the one task a small model kept failing (4 of 15)

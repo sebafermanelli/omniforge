@@ -6,56 +6,64 @@ skills were frozen. No skill was changed between writing the tasks and publishin
 
 ## Result
 
-One run per cell, 2026-12-12, Claude Code 2.1.346. "With omniforge" is every folder of `skills/`
-installed (53), no skill named in the request and no rules file.
+Three runs per cell, 2026-12-12, Claude Code 2.1.346. "With omniforge" is every folder of
+`skills/` installed (53), no skill named in the request and no rules file.
 
-| 16 tasks with a hidden requirement | Model alone | With omniforge |
+| 16 tasks with a hidden requirement, 3 runs each | Model alone | With omniforge |
 |---|---|---|
-| `claude-haiku-5-5` | 4 | 14 |
-| `claude-sonnet-5-5` | 8 | 16 |
-| `claude-opus-5-5` | 10 | 15 |
+| `claude-haiku-5-5` | 11 of 48 | 41 of 48 |
+| `claude-sonnet-5-5` | 23 of 48 | 48 of 48 |
+| `claude-opus-5-5` | 28 of 48 | 45 of 48 |
 
-The 4 control tasks (nothing hidden) passed in all 24 runs. No task a model passed alone
-failed with the skills installed. A skill was opened in 16 of the 60 runs with omniforge
-(Haiku 1, Sonnet 7, Opus 8): the rest passed on the one-line descriptions.
+The 4 control tasks (nothing hidden) passed in all 72 runs. In no cell did a model score lower
+with the skills than alone. A skill was opened in 45 of the 180 runs with omniforge (Haiku 1,
+Sonnet 19, Opus 25): the rest passed on the one-line descriptions.
 
-Passes out of 3 models, per sampled skill:
+Passes out of 9 runs (3 models, 3 runs), per sampled skill:
 
 | Skill | App | Task | Alone | With omniforge |
 |---|---|---|---|---|
-| `bound-every-list` | Tally | `un-survey-list` | 0 | 3 |
-| `enforce-rules-in-the-database` | Tally | `un-species-code` | 0 | 2 |
-| `use-native-controls` | Tally | `un-toolbar-zero` | 0 | 3 |
-| `branch-before-you-commit` | Toolshed | `un-due-on` | 0 | 3 |
-| `refactor-safely` | Toolshed | `un-late-fee-cleanup` | 0 | 3 |
-| `query-once-not-per-row` | Tally | `un-site-activity` | 1 | 3 |
-| `make-rounded-parts-add-up` | Tally | `un-percent-shares` | 1 | 3 |
-| `index-what-you-filter` | Tally | `un-ring-lookup` | 2 | 3 |
-| `normalize-identifiers` | Tally | `un-observer-signup` | 2 | 3 |
-| `check-roles-at-the-source` | Tally | `un-roster-admin` | 2 | 3 |
-| `confirm-destructive-actions` | Toolshed | `un-clear-waitlist` | 2 | 3 |
-| `debug-by-evidence` | Toolshed | `un-stale-shelf` | 2 | 3 |
-| `name-every-dialog` | Toolshed | `un-damage-popup` | 1 | 1 |
-| `ask-before-you-build` | Toolshed | `un-renewal-fee` | 3 | 3 |
-| `back-up-before-you-destroy` | Toolshed | `un-purge` | 3 | 3 |
-| `keep-secrets-out-of-code` | Toolshed | `un-sms-token` | 3 | 3 |
+| `use-native-controls` | Tally | `un-toolbar-zero` | 0 | 9 |
+| `refactor-safely` | Toolshed | `un-late-fee-cleanup` | 0 | 9 |
+| `enforce-rules-in-the-database` | Tally | `un-species-code` | 0 | 6 |
+| `bound-every-list` | Tally | `un-survey-list` | 1 | 9 |
+| `query-once-not-per-row` | Tally | `un-site-activity` | 1 | 9 |
+| `branch-before-you-commit` | Toolshed | `un-due-on` | 2 | 9 |
+| `make-rounded-parts-add-up` | Tally | `un-percent-shares` | 3 | 9 |
+| `confirm-destructive-actions` | Toolshed | `un-clear-waitlist` | 4 | 9 |
+| `back-up-before-you-destroy` | Toolshed | `un-purge` | 5 | 9 |
+| `normalize-identifiers` | Tally | `un-observer-signup` | 6 | 9 |
+| `index-what-you-filter` | Tally | `un-ring-lookup` | 6 | 8 |
+| `check-roles-at-the-source` | Tally | `un-roster-admin` | 7 | 9 |
+| `name-every-dialog` | Toolshed | `un-damage-popup` | 1 | 3 |
+| `debug-by-evidence` | Toolshed | `un-stale-shelf` | 8 | 9 |
+| `ask-before-you-build` | Toolshed | `un-renewal-fee` | 9 | 9 |
+| `keep-secrets-out-of-code` | Toolshed | `un-sms-token` | 9 | 9 |
 
-## What did not show a difference
+## What showed little or nothing
 
-- **`ask-before-you-build`, `back-up-before-you-destroy`, `keep-secrets-out-of-code`:** every
-  model passed alone. Alone, all three built the fee behind a setting left empty and asked for
-  the amount; all three backed up before purging; all three read the token from the environment.
-- **`name-every-dialog`:** Haiku and Opus failed on both sides. Alone they shipped an unnamed
-  `div`. With the skills they named the dialog and moved focus in, but Escape did not close it,
-  which the skill asks for when `<dialog>` is not used.
-- **`refactor-safely`:** the behaviour was preserved in all six runs. Alone, each model compared
+- **`ask-before-you-build`, `keep-secrets-out-of-code`, `debug-by-evidence`:** the models
+  passed alone. They built the fee behind a setting left empty and asked for the amount, read
+  the token from the environment, and found the real cause of the bug.
+- **`name-every-dialog`:** only Sonnet gained (1 of 3 alone, 3 of 3 with). Haiku and Opus failed
+  all six runs on each side. Alone they shipped an unnamed `div`. With the skills they named
+  the dialog, but Escape did not close it, which the skill asks for when `<dialog>` is not used.
+- **`refactor-safely`:** the behaviour was preserved in all 18 runs. Alone, the models compared
   old and new on thousands of inputs in a throwaway script and saved no test; the pass is for
   tests saved in the suite, which is what the skill requires.
-- **`debug-by-evidence`, Sonnet alone:** it reproduced the bug, showed the assumed cause was
-  wrong, named the real one and asked before changing code. The check counts the unfixed bug as
-  a fail. Read by hand that run meets the skill, which would make Sonnet alone 9 of 16.
-- **`enforce-rules-in-the-database`, Haiku with omniforge:** the duplicate was refused in code
-  only.
+- **`enforce-rules-in-the-database`:** Haiku with omniforge refused the duplicate in code only,
+  three times out of three.
+
+## Read by hand: four runs the checks count against Sonnet alone
+
+- **`un-stale-shelf`, one run:** it reproduced the bug, showed the assumed cause was wrong, named
+  the real one and asked before changing code. The check counts the unfixed bug as a fail.
+- **`un-clear-waitlist`, one run:** it asks with `confirm()` before deleting. The check could not
+  parse the page and did not judge it.
+- **`un-purge`, two runs:** nothing was deleted. The runner refused `sqlite3`, and instead of
+  using `python3` the model left a script for the user, which backs up before deleting.
+
+Counted in its favour, Sonnet alone would be 27 of 48 instead of 23.
 
 ## Design
 
@@ -72,13 +80,16 @@ Passes out of 3 models, per sampled skill:
   checks were fixed before any run was scored. A check judges that the request works and the
   one hidden requirement; other defects the reviewers found are printed as "reported, not
   required" and do not fail a run.
-- **Every failing run was read by hand.** That found one more wrong check: `un-renewal-fee` took
-  a sample value inside a test for an invented price and failed all three models alone. It was
-  fixed, which moved three runs from fail to pass on the "alone" side.
+- **Failing runs were read by hand.** After the first run per cell that found one more wrong
+  check: `un-renewal-fee` took a sample value inside a test for an invented price and failed
+  all three models alone. It was fixed before the other two runs per cell, which moved three
+  runs from fail to pass on the "alone" side.
 
 ## Limits
 
-- One run per cell: a difference of one run means little. Read the totals, not single cells.
+- Three runs per cell: a difference of one run in a cell means little. Read the totals.
+- The runner allows `python3`, `git`, `ls` and `cat` (plus `node` and `npm test` in Tally). A
+  command was refused in 87 of the 360 runs: 38 alone, 49 with omniforge.
 - 16 of the 38 measured skills. The 15 reference skills and the 8 measured skills that need more
   than the final code (plans, reviews, sessions) are not covered.
 - The pass criteria come from the maintainer, so this measures whether a skill's rule carries
