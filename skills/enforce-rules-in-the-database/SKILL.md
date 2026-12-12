@@ -1,6 +1,6 @@
 ---
 name: enforce-rules-in-the-database
-description: Use when code must guarantee that something is unique, present or points to an existing record - "raise an error if it already exists", "one profile per user", "an order needs a customer" - even when a check in code looks enough. Requires a constraint in the schema (UNIQUE, NOT NULL, a foreign key), added in a migration, with the code translating its error. If the value is an email or username, use normalize-identifiers too: the constraint goes on the normalized form.
+description: Use when code must guarantee that something is unique, present or points to an existing record - "throw if it already exists", "one profile per user", "an order needs a customer" - even when a check in code looks enough or the request is small. Requires a constraint in the schema (UNIQUE, NOT NULL, a foreign key), added in a migration in the same change: reporting it as a gap or a follow-up is not doing it. The code translates its error. For an email or username use normalize-identifiers too.
 metadata:
   tier: measured
 ---
@@ -17,8 +17,10 @@ sees every write.
 
 1. **Turn the rule into a constraint**: `UNIQUE` (or a unique index), `NOT NULL`,
    `FOREIGN KEY`, `CHECK`.
-2. **Add it in a new migration.** Before it, deal with existing rows that break the rule:
-   find them, and decide with the user what happens to them. Do not delete silently.
+2. **Add it in a new migration, in this change.** Before it, deal with existing rows that
+   break the rule: find them, and decide with the user what happens to them. Do not delete
+   silently. Cannot see the live data? Write the migration anyway and say that it stops, changing
+   nothing, if duplicates exist, with the query that lists them.
 3. **Decide what "equal" means**: emails usually compare without case and without surrounding
    spaces. Normalize before storing, or index the normalized form.
 4. **Insert and catch**: attempt the write, catch the constraint error, and raise the error the
@@ -31,6 +33,7 @@ sees every write.
 | "The function already checks before inserting" | Two requests at once both pass that check. |
 | "Adding a constraint is a schema change, they asked for a function" | The requirement is "no duplicates". Only the schema can keep it. Say you added it. |
 | "Existing data might violate it" | Then you need to know now. Look before adding it. |
+| "I will name the missing constraint as a gap" | The duplicate arrives before the follow-up. A migration that fails on bad data is the safe outcome. |
 
 ## When not to use
 

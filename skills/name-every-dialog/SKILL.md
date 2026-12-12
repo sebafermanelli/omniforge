@@ -1,6 +1,6 @@
 ---
 name: name-every-dialog
-description: Use when adding a popup, modal, dialog, drawer, lightbox or confirmation box to a web page. Requires a native dialog element opened with showModal(), or the full modal pattern, and always an accessible name - aria-labelledby pointing at its visible title, or aria-label - so a screen reader says what just opened.
+description: Use when adding a popup, modal, dialog, drawer, lightbox or confirmation box to a web page. Requires a native dialog element opened with showModal(), even when the page already has a popup made of a div - give the dialog its own CSS rule to match the look. A div with role=dialog is not enough - it also needs focus moved in, Tab kept inside and a key handler that closes it on Escape. Always an accessible name - aria-labelledby pointing at its visible title, or aria-label.
 metadata:
   tier: measured
 ---
@@ -39,6 +39,8 @@ most often left out because the dialog looks finished.
 |---|---|
 | "It has an `<h2>`, that is the title" | The heading is content. The name is the attribute that points at it. |
 | "`<dialog>` is accessible by default" | Its behavior is. Its name is yours to give. |
+| "The page's other popup is a `div`, I will match it" | Match its look, not its markup. Give the `<dialog>` its own CSS rule: a class that hides the `div` until it opens hides an open `<dialog>` too. |
+| "I added `role` and `aria-modal` to the `div`" | That only announces a modal. Escape, the Tab loop and the focus return are still yours to write. |
 
 ## When not to use
 

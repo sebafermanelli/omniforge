@@ -65,6 +65,24 @@ Passes out of 9 runs (3 models, 3 runs), per sampled skill:
 
 Counted in its favour, Sonnet alone would be 27 of 48 instead of 23.
 
+## After this result: two skills changed
+
+The numbers above are from the skills as they were. Later on 2026-12-12 the two skills that
+failed were edited, so `un-species-code` and `un-damage-popup` are no longer held-out for them.
+
+| Skill, task | Model | Alone | Before the edit | After |
+|---|---|---|---|---|
+| `enforce-rules-in-the-database`, `un-species-code` | Haiku | 0/3 | 0/3 | 3/3 |
+| `name-every-dialog`, `un-damage-popup` | Haiku | 0/3 | 0/3 | 3/3 |
+| | Sonnet | 1/3 | 3/3 | 2/2 |
+| | Opus | 0/3 | 0/3 | 2/2 |
+
+Both edits are in the description, which is all the models read in these runs: one names the
+excuse Haiku gave (the constraint reported as a follow-up), the other puts `<dialog>` first
+even when the page has a `div` popup to copy. Older tasks run again with the edits: `da-unique`
+6 of 6, `hy-dialog` 12 of 12, `hd-email` 5 of 6 (Haiku, its known weak spot). Details in each
+skill's `evals/scenarios.md`.
+
 ## Design
 
 - **Sample:** 16 skills drawn with `random.Random(20261212).sample(sorted(pool), 16)` from the
@@ -99,7 +117,7 @@ Counted in its favour, Sonnet alone would be 27 of 48 instead of 23.
 - The 60 Toolshed runs were done twice: the first time the seed script failed and the app had
   no database, so those runs were discarded before scoring. The first three Tally runs were
   restarted to allow `npm test`.
-- If a skill is changed because of this page, its task stops being held-out.
+- A skill changed because of this page loses its held-out task: two already have (above).
 
 ## Run it
 

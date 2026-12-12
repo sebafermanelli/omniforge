@@ -147,6 +147,10 @@ Three ways, and they mix:
 
 "No gap" means that model passed without the skill.
 
+On [new tasks](docs/held-out.md) `ask-before-you-build`, `keep-secrets-out-of-code` and
+`debug-by-evidence` showed no gap: the three models passed alone. `name-every-dialog` and
+`enforce-rules-in-the-database` failed there on some models and were fixed afterwards.
+
 **On the larger models** (2026-12-11), the ones many people audit and plan with. Without skills → with them:
 
 | | Opus 5.5 | Fable 5.2 |
