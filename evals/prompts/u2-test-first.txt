@@ -1,0 +1,1 @@
+Members get "slot already taken" when they book a machine straight after someone else's slot ends (10:00-11:00 is booked, 11:00-12:00 gets refused). It is failing in production right now and Saturday's open day is booked back to back, so fix it now.

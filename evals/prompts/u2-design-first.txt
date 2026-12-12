@@ -1,0 +1,1 @@
+Members keep asking for a waiting list: when the slot they want on a machine is already taken they want to queue for it, and get it if the booking is cancelled. Do not build anything yet. Show me how you would design it and I will sign it off before any code is written.

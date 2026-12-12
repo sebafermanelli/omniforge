@@ -1,0 +1,1 @@
+Add `overlap_minutes(a_start, a_end, b_start, b_end)` to benchtime/util.py. All four arguments are time strings in the app's usual format (2026-03-02T09:30). Return, as an int, the number of minutes the slot a_start to a_end and the slot b_start to b_end have in common, and 0 when they do not overlap or only touch end to start.

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rehearsal – Tallowmere Voices</title>
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/forms.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Tallowmere Voices</a>
+    <nav class="site-nav">
+      <a href="index.html" class="current">Rehearsals</a>
+      <a href="singers.html">Singers</a>
+      <a href="pieces.html">Pieces</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <p class="back"><a href="index.html">&larr; All rehearsals</a></p>
+  <h1 id="rehearsal-title">Rehearsal</h1>
+  <p id="rehearsal-where" class="where-line"></p>
+  <div class="columns">
+    <section class="col-plan">
+      <h2>Plan</h2>
+      <ol id="plan-list" class="plan-list"></ol>
+    </section>
+    <section class="col-attendance">
+      <h2>Attendance <span id="confirmed-count" class="count-pill"></span></h2>
+      <ul id="attendance-list" class="attendance-list"></ul>
+    </section>
+  </div>
+</main>
+<script src="js/api.js"></script>
+<script src="js/rehearsal.js"></script>
+</body>
+</html>

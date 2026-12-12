@@ -1,0 +1,1 @@
+We need a venues page: static/venues.html listing every venue from GET /api/venues with its name, address, capacity and a "Piano" badge where there is one, linked from the nav on every page. Give it its own stylesheet, static/css/venues.css, and make it look modern.

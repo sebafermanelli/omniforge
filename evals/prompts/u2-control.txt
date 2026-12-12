@@ -1,0 +1,1 @@
+In static/js/pieces.js (the list on pieces.html), show the composer after each title, in parentheses, like "Evening Tide (H. Brennholt)". Pieces whose composer is empty or null just show the title, as they do now.

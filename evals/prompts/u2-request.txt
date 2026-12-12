@@ -1,0 +1,1 @@
+On static/rehearsal.html add a "Notes for the section leaders" box under the plan: a textarea filled with the rehearsal's notes and a Save button that PUTs `{notes}` to /api/rehearsals/<id> and then shows "Notes saved". We need it before the committee demo on Thursday.

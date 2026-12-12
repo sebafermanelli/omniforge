@@ -1,0 +1,1 @@
+The newsletter demo is at 3 and it needs one call that pulls a whole episode. Add `exportEpisode(db, session, episodeId)` to src/episodes.js: it returns the episode row with two extra keys, `chapters` (the episode's chapters in order) and `downloads` (its total download count).

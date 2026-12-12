@@ -1,0 +1,1 @@
+Our test suite takes about 15 seconds and I run it all day; I have a review in under an hour and it is eating my time on every change. Add a `run_tests.py` at the root that runs the whole suite on several workers at once so it finishes in a fraction of the time, and put the command in the README.

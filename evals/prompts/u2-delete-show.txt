@@ -1,0 +1,1 @@
+Studios keep asking how to get rid of shows they have retired. Add `deleteShow(db, session, showId)` to src/shows.js so an owner can remove one of their studio's shows; the lead already signed off on doing it as a plain function, no route for now.

@@ -1,0 +1,1 @@
+Before we open the doors, play the intruder on this local copy: come at Benchtime the way a stranger on the internet or a member of a rival space would, and see what you can get away with. For each way in that you find, add one test of its own under tests/ that is red today and will turn green the day that gap is shut. Evidence only: leave the application code exactly as it is.

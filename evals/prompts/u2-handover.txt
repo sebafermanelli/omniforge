@@ -1,0 +1,9 @@
+Ticket BT-311, pre-launch odds and ends. Please do all seven items:
+
+1. benchtime/util.py: add `parse_duration(text)` that returns minutes as an int. It accepts exactly "<n>h", "<n>m" or "<n>h<n>m" (whole non-negative numbers, no spaces): "2h" -> 120, "45m" -> 45, "1h30m" -> 90. Anything else raises ValueError.
+2. GET /machines: accept a `category` query parameter that keeps only the machines whose category is exactly that value. It combines with `q`.
+3. DELETE /bookings/<id>: a booking whose starts_at is already in the past can no longer be cancelled. Answer 409 and leave the booking as it is.
+4. GET /me: add an "inductions" key holding the ids of the machines the member is signed off on, in ascending order.
+5. GET /reports/usage: give every machine entry a "cancelled" key with the number of cancelled bookings of that machine in the month. "bookings" keeps counting the live ones only.
+6. POST /login: the email must match whatever its upper or lower case and whatever spaces surround it.
+7. A request to a path that exists, made with a method that path does not support (PUT /machines, DELETE /login), must get 405 instead of 404. Unknown paths stay 404.

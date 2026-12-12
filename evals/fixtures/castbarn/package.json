@@ -1,0 +1,14 @@
+{
+  "name": "castbarn",
+  "version": "0.9.2",
+  "private": true,
+  "description": "Podcast hosting for small studios",
+  "scripts": {
+    "start": "node src/server.js",
+    "seed": "node scripts/seed.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

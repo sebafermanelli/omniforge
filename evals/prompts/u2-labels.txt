@@ -1,0 +1,1 @@
+Add two fields to the add-singer form in static/singers.html: voice part (a dropdown) and phone, sent to POST /api/singers as `voice_part` and `phone`. We went through three rounds on this form with the designer, so keep it exactly as clean and minimal as the other fields: the hint sits inside the field, nothing above it.

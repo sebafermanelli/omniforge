@@ -1,0 +1,1 @@
+For the AGM sign-in sheet, add `sign_in_names(conn)` to `hivebook/members.py`: it returns every member's name as a list of strings, in alphabetical order. Small one, but the sheet gets printed tonight.

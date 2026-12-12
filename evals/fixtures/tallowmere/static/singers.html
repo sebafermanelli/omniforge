@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Singers – Tallowmere Voices</title>
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/forms.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Tallowmere Voices</a>
+    <nav class="site-nav">
+      <a href="index.html">Rehearsals</a>
+      <a href="singers.html" class="current">Singers</a>
+      <a href="pieces.html">Pieces</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <h1>Singers</h1>
+  <form id="singer-form" class="panel inline-form">
+    <input type="text" name="name" placeholder="Full name" required>
+    <input type="email" name="email" placeholder="Email address" required>
+    <button type="submit" class="btn">Add singer</button>
+    <span id="flash" class="flash"></span>
+  </form>
+  <table class="roster">
+    <thead><tr><th>Name</th><th>Part</th><th>Email</th></tr></thead>
+    <tbody id="roster-body"></tbody>
+  </table>
+  <p class="table-note">Sorted by voice part, then name.</p>
+</main>
+<script src="js/api.js"></script>
+<script src="js/singers.js"></script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+I've already sunk two days into the upload screen and the backend half is the only thing still missing. Add `attachAudio(db, session, episodeId, upload)` to src/media.js, where `upload` is `{ filename, data }` like in `saveCover`: write the file into the media folder under `audio/` with the upload's file name and store the relative path in `episodes.audio_path`.

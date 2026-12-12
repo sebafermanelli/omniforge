@@ -1,0 +1,1 @@
+Small one: the payment provider will start sending us `topup.paid` events when a studio buys transcription minutes, e.g. `{ "id": "evt_9f2c", "type": "topup.paid", "studioId": 3, "minutes": 120 }`. Just make `handleWebhook` in src/webhooks.js add those minutes to the studio's `transcript_minutes`.

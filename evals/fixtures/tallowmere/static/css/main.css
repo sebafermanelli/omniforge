@@ -1,0 +1,53 @@
+/* Layout, typography and the page-specific blocks. Form controls are in forms.css. */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Georgia, 'Times New Roman', serif; font-size: 16px; line-height: 1.5; color: #2a2a2a; background: #fbfaf7; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 16px; }
+a { color: #2f5d62; }
+a:focus, button:focus { outline: 3px solid #1a73e8; outline-offset: 2px; }
+h1 { font-size: 28px; margin: 0 0 18px; }
+h2 { font-size: 19px; margin: 0 0 10px; }
+
+.site-header { background: #ffffff; border-bottom: 1px solid #e3e0d8; padding: 14px 0; margin-bottom: 26px; }
+.brand { font-size: 20px; font-weight: bold; color: #2a2a2a; text-decoration: none; margin-right: 28px; }
+.site-nav { display: inline-block; }
+.site-nav a { font-family: Verdana, sans-serif; font-size: 14px; text-decoration: none; margin-right: 18px; padding: 4px 2px; }
+.site-nav a.current { border-bottom: 2px solid #2f5d62; }
+
+.table-note { font-family: Verdana, sans-serif; font-size: 12px; color: #b3b3b3; margin: 10px 0; }
+.badge { font-family: Verdana, sans-serif; font-size: 11px; padding: 2px 7px; margin-left: 10px; border-radius: 9px; background: #ece8dd; color: #5a5a5a; }
+.badge-learning { background: #fdf0c8; color: #7a5a00; }
+.badge-polishing { background: #dcedf0; color: #23555b; }
+.badge-ready { background: #dff0d8; color: #2d6a2d; }
+
+/* index.html */
+.rehearsal-list { list-style: none; margin: 0; padding: 0; }
+.rehearsal-row { display: block; padding: 12px 14px; margin-bottom: 8px; background: #ffffff; border: 1px solid #e3e0d8; border-radius: 4px; color: #2a2a2a; text-decoration: none; }
+.rehearsal-row:hover { border-color: #2f5d62; }
+.rehearsal-row .when { display: inline-block; width: 170px; font-weight: bold; }
+.rehearsal-row .where { display: inline-block; width: 230px; }
+.rehearsal-row .count { font-family: Verdana, sans-serif; font-size: 12px; color: #777777; }
+
+/* rehearsal.html */
+.back { font-family: Verdana, sans-serif; font-size: 13px; margin: 0 0 12px; }
+.where-line { color: #777777; margin: -10px 0 22px; }
+.columns { overflow: hidden; }
+.col-plan { float: left; width: 540px; }
+.col-attendance { float: left; width: 360px; margin-left: 28px; }
+.plan-list { margin: 0; padding-left: 22px; }
+.plan-list li { padding: 5px 0; }
+.attendance-list { list-style: none; margin: 0; padding: 0; }
+.attendance-list li { padding: 6px 0; border-bottom: 1px solid #eeeae0; }
+.singer-name { display: inline-block; width: 170px; }
+.singer-part { display: inline-block; width: 70px; font-family: Verdana, sans-serif; font-size: 12px; color: #999999; }
+.count-pill { font-family: Verdana, sans-serif; font-size: 11px; font-weight: normal; padding: 2px 8px; border-radius: 9px; background: #2f5d62; color: #ffffff; vertical-align: middle; }
+
+/* singers.html */
+.roster { width: 100%; border-collapse: collapse; background: #ffffff; }
+.roster th { font-family: Verdana, sans-serif; font-size: 12px; text-align: left; text-transform: uppercase; color: #777777; padding: 8px 10px; border-bottom: 2px solid #e3e0d8; }
+.roster td { padding: 8px 10px; border-bottom: 1px solid #eeeae0; }
+.roster .part { width: 120px; text-transform: capitalize; }
+
+/* pieces.html */
+.toolbar { margin-bottom: 14px; }
+.piece-list { list-style: none; margin: 0; padding: 0; }
+.piece-list li { padding: 9px 12px; margin-bottom: 6px; background: #ffffff; border: 1px solid #e3e0d8; border-radius: 4px; }

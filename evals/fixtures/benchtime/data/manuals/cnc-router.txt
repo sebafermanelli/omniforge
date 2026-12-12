@@ -1,0 +1,6 @@
+CNC ROUTER - QUICK SHEET
+
+1. Clamp the sheet at four points; check the spoilboard is flat.
+2. Zero the Z axis with the puck, not by eye.
+3. Ear and eye protection for everyone inside the yellow line.
+4. Vacuum the bed before you leave.

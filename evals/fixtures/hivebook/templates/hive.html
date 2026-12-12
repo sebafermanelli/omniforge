@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hive $tag</title>
+<style>
+  body { font-family: Georgia, serif; margin: 2rem; }
+  table { border-collapse: collapse; margin-bottom: 1.5rem; }
+  th, td, caption { border: 1px solid #999; padding: 0.3rem 0.8rem; text-align: left; }
+</style>
+</head>
+<body>
+<h1>Hive $tag</h1>
+<p>Kept by $member at $apiary. Queen raised in: $queen_year.</p>
+
+<table class="latest">
+<caption>Latest inspection: $last_inspected</caption>
+<tr><th>Brood frames</th><td>$brood_frames</td></tr>
+<tr><th>Mites per 100 bees</th><td>$varroa_count</td></tr>
+<tr><th>Hive beetles seen</th><td>$beetle_count</td></tr>
+</table>
+
+<h2>History: $inspections inspections</h2>
+<table class="history">
+<tr><th>Date</th><th>Brood frames</th><th>Mites</th><th>Beetles</th><th>Notes</th></tr>
+$history_rows
+</table>
+</body>
+</html>

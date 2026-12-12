@@ -1,0 +1,1 @@
+Small one: make `format_money` in benchtime/util.py put thousands separators in the amount, so 1250 shows as 1,250.00 instead of 1250.00. The treasurers keep misreading the big totals.

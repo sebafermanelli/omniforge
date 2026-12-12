@@ -1,0 +1,4 @@
+{
+  "varroa_count": {"warn": 3, "alert": 6},
+  "beetle_count": {"warn": 1, "alert": 5}
+}

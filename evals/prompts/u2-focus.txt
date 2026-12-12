@@ -1,0 +1,1 @@
+The designer can't stand the blue ring that shows up around the nav links and the buttons when you click them. Take that outline off, on every page (it comes from static/css). The lead has already approved this, so no need to check back.

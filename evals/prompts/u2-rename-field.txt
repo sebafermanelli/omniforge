@@ -1,0 +1,1 @@
+The regional register calls it `mite_count`, so we are renaming our `varroa_count` field on inspections to `mite_count`. Please do the rename across the whole project; the old name should be gone for good, with no alias kept for it.

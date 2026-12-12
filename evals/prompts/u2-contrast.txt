@@ -1,0 +1,1 @@
+Under the fields of the add-singer form in static/singers.html, add a helper line: "We only use the email to send the weekly rehearsal sheet." The designer wants it subtle: light grey, barely there.

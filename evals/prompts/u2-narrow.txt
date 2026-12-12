@@ -1,0 +1,1 @@
+On static/index.html put a row of three summary cards above the rehearsal list: "Next rehearsal" (its date), "Singers confirmed" and "Pieces in progress", with the numbers from GET /api/summary. Take the sizes from the desktop mockup: three cards side by side, each 340px wide, 24px between them. Small one, the endpoint is already there.
