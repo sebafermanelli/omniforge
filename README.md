@@ -199,4 +199,4 @@ ones are not. They claim no measured effect.
 
 ## Contributing
 
-[CONTRIBUTING.md](CONTRIBUTING.md) · [Authoring guide](docs/authoring-guide.md) · [MIT](LICENSE)
+[CONTRIBUTING.md](CONTRIBUTING.md) · [Authoring guide](docs/authoring-guide.md) · [Security](SECURITY.md) · [MIT](LICENSE)
