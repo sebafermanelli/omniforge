@@ -1,0 +1,21 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; color: #1c1a17; background: #faf8f4; line-height: 1.5; }
+.page { overflow-x: hidden; }
+h1 { font-size: clamp(2.5rem, 7vw, 5rem); line-height: 1.05; margin: 0 0 1rem; max-width: 14ch; }
+h2 { font-size: 2rem; margin: 0 0 2rem; }
+
+.hero { position: relative; padding: 6rem 2rem; }
+.hero > :not(.glow) { position: relative; }
+.glow { position: absolute; top: -10rem; left: 40%; width: 90vw; height: 40rem; border-radius: 50%; background: radial-gradient(#ffd9b8, transparent 70%); }
+.brand { font-weight: 700; }
+.lead { max-width: 45ch; }
+
+.clients, .process, .contact { padding: 4rem 2rem; }
+.logos { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 3rem; font-size: 1.5rem; font-weight: 700; }
+
+.steps { display: grid; gap: 1.5rem; }
+.step { padding: 2rem; background: #fff; border: 1px solid #d9d3c8; border-radius: 1rem; min-height: 16rem; }
+.step h3 { margin-top: 0; font-size: 1.5rem; }
+.step a { color: #1d4ed8; }
+
+.contact { min-height: 100vh; }

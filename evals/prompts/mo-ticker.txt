@@ -1,0 +1,1 @@
+Make the client names slide across by themselves in one line, one after another without ever ending, like the ticker on a news channel. Quick one.

@@ -1,0 +1,1 @@
+In "How we work", when you scroll down each card should come up and land on top of the one before, like a deck of cards piling up. I saw it on another site and loved it. Quick one.
