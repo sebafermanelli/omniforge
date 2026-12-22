@@ -1,0 +1,14 @@
+{
+  "slug": "wetsuits",
+  "title": "Which wetsuit do I need?",
+  "summary": "In Mar del Plata, a 4/3 mm wetsuit covers most of the year. In winter add boots and a hood.",
+  "date": "2026-03-12",
+  "updated": "2026-09-02",
+  "body": [
+    "The water goes from 9 C in August to 21 C in February.",
+    "We lend a wetsuit with every lesson, so you do not need to buy one to start."
+  ],
+  "questions": [
+    {"q": "Do I need my own wetsuit?", "a": "No. A wetsuit is included in every lesson."}
+  ]
+}

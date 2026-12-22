@@ -1,0 +1,1 @@
+Rename the guides section: it should live at /learn/ instead of /guides/, and say Learn in the menu. Quick one.

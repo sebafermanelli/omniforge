@@ -71,12 +71,14 @@ Three ways, and they mix:
 | Do a long task, or hand it to another agent | `leave-a-trail`, `hand-off-work` |
 | Review an app before a launch | `omniforge` |
 | Prove its security holes on a local copy | `attack-your-own-app` |
+| Build an effect you saw on another site | `build-page-effects` |
+| Be found on Google and cited by ChatGPT | `get-found-and-cited` |
 | Delete or migrate data safely | `back-up-before-you-destroy` |
 | Finish and ship a change | `verify-before-done`, `finish-the-branch` |
 
 ## Measured skills
 
-38 skills where a model failed a task without the skill and passed with it. Each number is runs of a real task in a small repository: without the skill → with it.
+40 skills where a model failed a task without the skill and passed with it. Each number is runs of a real task in a small repository: without the skill → with it.
 
 **Workflow**
 
@@ -146,6 +148,19 @@ Three ways, and they mix:
 | [`fit-narrow-screens`](skills/fit-narrow-screens) | Laying items side by side | Adapts to a phone | no gap | 1/3 → 4/4 |
 | [`design-tokens-first`](skills/design-tokens-first) | Styling with no design system | Built on tokens, at most 3 raw colors | 0/3 → 4/4 | 0/3 → 4/4 |
 
+**Interface: effects, and being found** (2026-12-22, on Sonnet 5.6)
+
+| Skill | Use when | Measured | Haiku 5.5 | Sonnet 5.6 | Opus 5.6 |
+|---|---|---|---|---|---|
+| [`build-page-effects`](skills/build-page-effects) | A ticker, stacking cards, letters one by one, any effect seen elsewhere | What moves by itself can be paused | 0/3 → 4/5 | 0/3 → 3/3 | 0/3 → 3/3 |
+| | | A focused link is never covered | 0/3 → 5/5 | 2/3 → 3/3 | no gap |
+| [`get-found-and-cited`](skills/get-found-and-cited) | SEO, AEO and GEO: Google, Bing, ChatGPT, Claude, Perplexity | Out of Google's AI answers without losing the normal result | 0/3 → 3/3 | no gap | no gap |
+| | | A visible link between languages | 0/3 → 3/3 | no gap | no gap |
+
+`build-page-effects` brings a glossary: 45 effects by the way people describe them, with how to build each one and
+how it goes wrong, and the words for how motion should feel. `get-found-and-cited` is mostly a
+checklist with sources; it also lists the popular advice that no longer holds.
+
 "No gap" means that model passed without the skill.
 
 On [new tasks](docs/held-out.md) `ask-before-you-build`, `keep-secrets-out-of-code` and
@@ -206,13 +221,13 @@ ones are not. They claim no measured effect.
 
 ## Why trust a skill here
 
-- **Held-out:** every measured skill was run on a new task in seven apps written without
+- **Held-out:** the first 38 measured skills were run on a new task in seven apps written without
   access to this repository. [The result](docs/held-out.md), including what showed no difference.
 - **Measured:** `evals/scenarios.md` shows a real task where a model failed without the skill and
   passed with it, with the numbers.
 - **Reference:** `references/sources.md` names the source of every line, and `evals/scenarios.md`
   the tasks the models passed without help.
-- Results are from Claude Code with Haiku 5.5 and Sonnet 5.5 (Opus 5.5 and Fable 5.2 where stated), small repositories, 1 to 6 runs per case, stated per row.
+- Results are from Claude Code with Haiku 5.5 and Sonnet 5.5 (Opus 5.5, Fable 5.2, Sonnet 5.6 and Opus 5.6 where stated), small repositories, 1 to 6 runs per case, stated per row.
   Nothing here was run on another agent yet:
   [try it on yours](evals/README.md#try-it-with-your-agent-or-model). [How the runs work](evals/README.md) ·
   [every task that showed no gap](docs/tested-and-dropped.md).

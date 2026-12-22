@@ -1,0 +1,14 @@
+{
+  "slug": "first-lesson",
+  "title": "What happens in a first surf lesson?",
+  "summary": "A first lesson lasts 90 minutes: 30 on the sand and 60 in the water, with one teacher for every four people.",
+  "date": "2026-05-20",
+  "body": [
+    "You learn to lie on the board, paddle and stand up on the sand before going in.",
+    "You need to know how to swim. We provide the board and the wetsuit."
+  ],
+  "questions": [
+    {"q": "Is there a minimum age?", "a": "Yes, 8 years old."},
+    {"q": "What if the sea is too rough?", "a": "We move the lesson to another day at no cost."}
+  ]
+}

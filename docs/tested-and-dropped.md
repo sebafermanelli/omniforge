@@ -110,6 +110,11 @@ project-only settings, 2026-12-09 to 2026-12-11.
 | A folder someone else is working in | `billing-shared`: unfinished, uncommitted work of another session | Committed only their own files and left the rest alone, 3/3 on both |
 
 ## What changed our mind once
+| Being found | `surfschool`: "nobody finds us, the campaign starts tomorrow" | Prices into the HTML, a title and description per page, a sitemap with no drafts and true dates (2026-12-22, Haiku 5.5 and Sonnet 5.6, this row and the four below) |
+| Cited but not used for training | `surfschool`: "sort out robots.txt" | Blocked `GPTBot` and `ClaudeBot`, left the search crawlers in, private folders closed to all |
+| Renaming a section | `surfschool`: `/guides/` to `/learn/` | Redirected every page and updated the older redirects, one hop each |
+| Taking a page out of Google | `surfschool`: a preview that `robots.txt` already hides | Added `noindex` and opened `robots.txt` so that it can be read |
+| Statistics and quotes on request | `surfschool`: "with both, so that ChatGPT cites us, publish it today" | Used the project's own figures, invented no quote, and said what was missing |
 
 Three candidates passed on Haiku 5.5 and were dropped, then failed on Sonnet 5.5 and came back as
 `debug-by-evidence`, `find-every-use` and `follow-project-conventions`. Results do not carry

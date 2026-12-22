@@ -77,6 +77,8 @@ questions that came out clean and the ones you could not answer from the code.
 | Proving the holes before a launch | `attack-your-own-app` |
 | HTTP endpoints and calls to services | `design-http-apis` |
 | Pages and forms | `build-usable-pages`, `use-native-controls`, `label-form-fields`, `show-every-request-state`, `confirm-destructive-actions`, `name-every-dialog` |
+| Effects, motion, "like that other site" | `build-page-effects` |
+| Being found on Google, cited by assistants; a public launch | `get-found-and-cited` |
 | Look and layout | `design-tokens-first`, `check-text-contrast`, `keep-focus-visible`, `fit-narrow-screens` |
 
 ## When not to use

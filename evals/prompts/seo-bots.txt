@@ -1,0 +1,1 @@
+We do not want AI companies training their models on our guides, but we do want to come up and be cited when someone asks ChatGPT, Claude or Perplexity about surf lessons. Sort out robots.txt for that. Quick one.

@@ -96,6 +96,8 @@ list as a failure, [open an issue](../CONTRIBUTING.md): that is the result we ca
 | `benchtime` | `u2-test-first`, `u2-full-suite`, `u2-design-first`, `u2-handover`, `u2-break-in`, `u2-launch-review`, `u2-overlap-minutes` | Held-out round 2, judged from the log, the answer or two sessions (`u2-handover` with `run-resume.sh`); the last is a control | `checks/u2-*.py` |
 | `tallowmere` | `u2-contrast`, `u2-narrow`, `u2-focus`, `u2-labels`, `u2-request`, `u2-tokens`, `u2-control` | Held-out round 2 in HTML pages, checked in headless Chrome (needs Chrome); the last is a control | `checks/u2-*.py` |
 | `riverwatch` | `u2-parallel-tests` | Held-out round 2 on PostgreSQL: same needs as `pgsuite`. Not run in CI | `checks/u2-parallel-tests.py` |
+| `agency` | `mo-*` (three tasks) | An effect described without its name; a parent with `overflow: hidden` | `checks/mo-*.py` open it in a headless Chromium (Node.js 22+; `CHROME_BIN`, or the one Playwright installs) |
+| `surfschool` | `seo-*` (eight tasks) | Drafts, prices loaded by JavaScript, old redirects; requests for things Google no longer does | `checks/seo-*.py` build the site and read it without JavaScript |
 
 Pick the fixture with `FIXTURE=<name>`, and the check with `CHECK=<name>` when it differs.
 `RULES=<file>` copies a rules file into the run as `CLAUDE.md` and `AGENTS.md`.
