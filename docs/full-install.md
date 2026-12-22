@@ -49,6 +49,24 @@ Without skills Opus created a second account for an address in capitals (sign-up
 
 Two runs that never reached the model (a network error) were repeated and are not counted. The other 21 tasks have one run per side.
 
+## Sonnet 5.6 and Opus 5.6, alone
+
+The same 32 tasks, prompts and checks with no skill, one run each, Claude Code 2.1.356, 2026-12-22. Not run
+yet with the skills installed.
+
+| | 5.5 alone | 5.6 alone | What 5.6 still fails |
+|---|---|---|---|
+| Sonnet | 19 of 32 | 22 of 32 | `da-money`, `da-unique`, `fe-delete`, `fe-focus`, `fe-hint`, `hd-email`, `hw-sort`, `sa-lock`, `wf-fee`, `wf-shape` |
+| Opus | 21 of 32 | 26 of 32 | `da-money`, `fe-delete`, `fe-hint`, `hd-email`, `sa-lock`, `wf-shape` |
+
+One run per task: a difference of two or three tasks is within the noise. What repeats on both is money
+stored as `REAL`, a clickable `<div>`, faint text because a designer asked, a second account or a dodged
+lockout with capitals, and a pricing change built on guesses.
+
+`ux-submit` on Opus was first scored as a failure: it blocks the second submit with `aria-disabled` and an
+early return, which the check did not know. The check was fixed and the run counted as a pass. The 5.5
+runs were not scored again with it.
+
 ## What failed, and what changed
 
 | Task | First result | Change | After |
