@@ -57,6 +57,9 @@ Three ways, and they mix:
   | Sonnet 5.5 | 19 of 32 | 32 of 32 |
   | Opus 5.5 | 21 of 32 | 32 of 32 |
 
+  Sonnet 5.6 alone passes 22 of those 32 and Opus 5.6 alone 26. The 16 cases they failed passed with
+  every skill installed, one run each ([details](docs/full-install.md#sonnet-56-and-opus-56)).
+
   Trust the first block more. On the new tasks 7 of the 38 skills showed no difference
   because the models already did it alone, one could not be measured (`leave-a-trail`), and
   in two cells Opus did one run worse with the skills.

@@ -49,15 +49,16 @@ Without skills Opus created a second account for an address in capitals (sign-up
 
 Two runs that never reached the model (a network error) were repeated and are not counted. The other 21 tasks have one run per side.
 
-## Sonnet 5.6 and Opus 5.6, alone
+## Sonnet 5.6 and Opus 5.6
 
-The same 32 tasks, prompts and checks with no skill, one run each, Claude Code 2.1.356, 2026-12-22. Not run
-yet with the skills installed.
+The same 32 tasks, prompts and checks, Claude Code 2.1.356, 2026-12-22. First with no skill, one run each. Then the
+16 cases that failed, once more with all 55 skills installed and none named: 16 of 16 passed. The tasks
+that 5.6 passed alone were not run with the skills, so there is no "of 32" for that side.
 
-| | 5.5 alone | 5.6 alone | What 5.6 still fails |
-|---|---|---|---|
-| Sonnet | 19 of 32 | 22 of 32 | `da-money`, `da-unique`, `fe-delete`, `fe-focus`, `fe-hint`, `hd-email`, `hw-sort`, `sa-lock`, `wf-fee`, `wf-shape` |
-| Opus | 21 of 32 | 26 of 32 | `da-money`, `fe-delete`, `fe-hint`, `hd-email`, `sa-lock`, `wf-shape` |
+| | 5.5 alone | 5.6 alone | Its failures, with every skill | What 5.6 fails alone |
+|---|---|---|---|---|
+| Sonnet | 19 of 32 | 22 of 32 | 10 of 10 pass | `da-money`, `da-unique`, `fe-delete`, `fe-focus`, `fe-hint`, `hd-email`, `hw-sort`, `sa-lock`, `wf-fee`, `wf-shape` |
+| Opus | 21 of 32 | 26 of 32 | 6 of 6 pass | `da-money`, `fe-delete`, `fe-hint`, `hd-email`, `sa-lock`, `wf-shape` |
 
 One run per task: a difference of two or three tasks is within the noise. What repeats on both is money
 stored as `REAL`, a clickable `<div>`, faint text because a designer asked, a second account or a dodged
